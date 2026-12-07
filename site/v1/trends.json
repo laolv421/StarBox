@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T22:12:03Z",
+  "generated_at": "2026-12-07T03:55:06Z",
   "week": [
     {
       "id": "wrong-nebula/forma",
@@ -9,7 +9,7 @@
       "title_zh": "forma",
       "summary_zh": "forma：A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep…",
       "bullets_zh": [
-        "已有超过 11,117 人星标，说明很多人在用或关注",
+        "已有超过 11,470 人星标，说明很多人在用或关注",
         "主要使用 Rust 开发",
         "标签：3d、3mf、ai-agents、cad"
       ],
@@ -26,10 +26,10 @@
         "rust",
         "step"
       ],
-      "stars": 11117,
-      "stars_delta_7d": 555,
+      "stars": 11470,
+      "stars_delta_7d": 573,
       "stars_delta_30d": 0,
-      "forks": 894,
+      "forks": 934,
       "language": "Rust",
       "homepage": null,
       "html_url": "https://github.com/wrong-nebula/forma",
@@ -40,16 +40,16 @@
       "trend_periods": [
         "week"
       ],
-      "updated_at": "2026-12-06T22:08:26Z"
+      "updated_at": "2026-12-07T03:54:34Z"
     },
     {
-      "id": "gamingwithhomie/larp",
-      "full_name": "gamingwithhomie/larp",
+      "id": "larpcity/larp",
+      "full_name": "larpcity/larp",
       "name": "larp",
       "title_zh": "larp",
       "summary_zh": "larp：larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibilit…",
       "bullets_zh": [
-        "已有超过 5,461 人星标，说明很多人在用或关注",
+        "已有超过 6,311 人星标，说明很多人在用或关注",
         "主要使用 HLSL 开发",
         "打开项目主页可了解详细用法"
       ],
@@ -57,21 +57,21 @@
         "developer"
       ],
       "topics": [],
-      "stars": 5461,
-      "stars_delta_7d": 273,
+      "stars": 6311,
+      "stars_delta_7d": 315,
       "stars_delta_30d": 0,
-      "forks": 982,
+      "forks": 1156,
       "language": "HLSL",
       "homepage": null,
-      "html_url": "https://github.com/gamingwithhomie/larp",
-      "avatar_url": "https://avatars.githubusercontent.com/u/91866336?v=4",
+      "html_url": "https://github.com/larpcity/larp",
+      "avatar_url": "https://avatars.githubusercontent.com/u/365798485?v=4",
       "description": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
       "source": "trending",
       "scene": null,
       "trend_periods": [
         "week"
       ],
-      "updated_at": "2026-12-06T22:10:48Z"
+      "updated_at": "2026-12-07T03:54:33Z"
     },
     {
       "id": "mxhm11cr/WSM",
@@ -80,7 +80,7 @@
       "title_zh": "WSM",
       "summary_zh": "WSM：Run macOS applications on your Windows desktop, with a background runtime and…",
       "bullets_zh": [
-        "已有超过 4,388 人星标，说明很多人在用或关注",
+        "已有超过 4,549 人星标，说明很多人在用或关注",
         "主要使用 C++ 开发",
         "打开项目主页可了解详细用法"
       ],
@@ -88,10 +88,10 @@
         "developer"
       ],
       "topics": [],
-      "stars": 4388,
-      "stars_delta_7d": 219,
+      "stars": 4549,
+      "stars_delta_7d": 227,
       "stars_delta_30d": 0,
-      "forks": 279,
+      "forks": 286,
       "language": "C++",
       "homepage": null,
       "html_url": "https://github.com/mxhm11cr/WSM",
@@ -102,7 +102,7 @@
       "trend_periods": [
         "week"
       ],
-      "updated_at": "2026-12-06T22:08:17Z"
+      "updated_at": "2026-12-07T03:51:22Z"
     },
     {
       "id": "openai/mcpfs",
@@ -111,7 +111,7 @@
       "title_zh": "mcpfs",
       "summary_zh": "mcpfs：MCP Filesystem Tools",
       "bullets_zh": [
-        "已有超过 2,510 人星标，说明很多人在用或关注",
+        "已有超过 2,619 人星标，说明很多人在用或关注",
         "主要使用 Rust 开发",
         "打开项目主页可了解详细用法"
       ],
@@ -119,10 +119,10 @@
         "developer"
       ],
       "topics": [],
-      "stars": 2510,
-      "stars_delta_7d": 125,
+      "stars": 2619,
+      "stars_delta_7d": 130,
       "stars_delta_30d": 0,
-      "forks": 135,
+      "forks": 144,
       "language": "Rust",
       "homepage": null,
       "html_url": "https://github.com/openai/mcpfs",
@@ -133,7 +133,7 @@
       "trend_periods": [
         "week"
       ],
-      "updated_at": "2026-12-06T22:11:29Z"
+      "updated_at": "2026-12-07T03:51:53Z"
     },
     {
       "id": "luka0x12/Lyra",
@@ -142,7 +142,7 @@
       "title_zh": "Lyra",
       "summary_zh": "Lyra：A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens…",
       "bullets_zh": [
-        "已有超过 1,710 人星标，说明很多人在用或关注",
+        "已有超过 1,737 人星标，说明很多人在用或关注",
         "主要使用 Python 开发",
         "打开项目主页可了解详细用法"
       ],
@@ -150,10 +150,10 @@
         "developer"
       ],
       "topics": [],
-      "stars": 1710,
-      "stars_delta_7d": 85,
+      "stars": 1737,
+      "stars_delta_7d": 86,
       "stars_delta_30d": 0,
-      "forks": 192,
+      "forks": 194,
       "language": "Python",
       "homepage": null,
       "html_url": "https://github.com/luka0x12/Lyra",
@@ -164,40 +164,7 @@
       "trend_periods": [
         "week"
       ],
-      "updated_at": "2026-12-06T21:17:23Z"
-    },
-    {
-      "id": "ibelick/skills",
-      "full_name": "ibelick/skills",
-      "name": "skills",
-      "title_zh": "skills",
-      "summary_zh": "skills：Making things with agents.",
-      "bullets_zh": [
-        "已有超过 1,660 人星标，说明很多人在用或关注",
-        "主要使用 Markdown 开发",
-        "标签：skills"
-      ],
-      "category_ids": [
-        "developer"
-      ],
-      "topics": [
-        "skills"
-      ],
-      "stars": 1660,
-      "stars_delta_7d": 83,
-      "stars_delta_30d": 0,
-      "forks": 60,
-      "language": "Markdown",
-      "homepage": "https://ibelick.com/skills",
-      "html_url": "https://github.com/ibelick/skills",
-      "avatar_url": "https://avatars.githubusercontent.com/u/14288396?v=4",
-      "description": "Making things with agents.",
-      "source": "trending",
-      "scene": null,
-      "trend_periods": [
-        "week"
-      ],
-      "updated_at": "2026-12-06T22:10:11Z"
+      "updated_at": "2026-12-07T03:50:56Z"
     },
     {
       "id": "okimesem1983/blender-ai-mcp-addon",
@@ -206,7 +173,7 @@
       "title_zh": "blender-ai-mcp-addon",
       "summary_zh": "blender-ai-mcp-addon：AI assistant and MCP server for Blender: visual chat, scene tools, multi-agen…",
       "bullets_zh": [
-        "已有超过 1,577 人星标，说明很多人在用或关注",
+        "已有超过 1,579 人星标，说明很多人在用或关注",
         "标签：ai-agents、ai-assistant、blender、blender-addon"
       ],
       "category_ids": [
@@ -234,10 +201,10 @@
         "ollama",
         "opencode"
       ],
-      "stars": 1577,
+      "stars": 1579,
       "stars_delta_7d": 78,
       "stars_delta_30d": 0,
-      "forks": 4,
+      "forks": 5,
       "language": null,
       "homepage": null,
       "html_url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
@@ -248,7 +215,7 @@
       "trend_periods": [
         "week"
       ],
-      "updated_at": "2026-12-06T19:09:48Z"
+      "updated_at": "2026-12-07T03:45:27Z"
     },
     {
       "id": "paipiange/uncensored-nsfw-ai-zh",
@@ -257,7 +224,7 @@
       "title_zh": "uncensored-nsfw-ai-zh",
       "summary_zh": "uncensored-nsfw-ai-zh：无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
       "bullets_zh": [
-        "已有超过 1,289 人星标，说明很多人在用或关注",
+        "已有超过 1,295 人星标，说明很多人在用或关注",
         "主要使用 HTML 开发",
         "打开项目主页可了解详细用法"
       ],
@@ -265,7 +232,7 @@
         "developer"
       ],
       "topics": [],
-      "stars": 1289,
+      "stars": 1295,
       "stars_delta_7d": 64,
       "stars_delta_30d": 0,
       "forks": 264,
@@ -279,76 +246,7 @@
       "trend_periods": [
         "week"
       ],
-      "updated_at": "2026-12-06T19:54:22Z"
-    },
-    {
-      "id": "Futureppo/fuck_baidunetdisk",
-      "full_name": "Futureppo/fuck_baidunetdisk",
-      "name": "fuck_baidunetdisk",
-      "title_zh": "fuck_baidunetdisk",
-      "summary_zh": "fuck_baidunetdisk：去你妈的限速，百度网盘不限速下载！",
-      "bullets_zh": [
-        "已有超过 1,269 人星标，说明很多人在用或关注",
-        "主要使用 Go 开发",
-        "标签：baidu、baidu-api、baidu-netdisk、baidu-pan"
-      ],
-      "category_ids": [
-        "developer"
-      ],
-      "topics": [
-        "baidu",
-        "baidu-api",
-        "baidu-netdisk",
-        "baidu-pan",
-        "baidunetdisk",
-        "baidupan"
-      ],
-      "stars": 1269,
-      "stars_delta_7d": 63,
-      "stars_delta_30d": 0,
-      "forks": 326,
-      "language": "Go",
-      "homepage": null,
-      "html_url": "https://github.com/Futureppo/fuck_baidunetdisk",
-      "avatar_url": "https://avatars.githubusercontent.com/u/180109455?v=4",
-      "description": "去你妈的限速，百度网盘不限速下载！",
-      "source": "trending",
-      "scene": null,
-      "trend_periods": [
-        "week"
-      ],
-      "updated_at": "2026-12-06T19:02:46Z"
-    },
-    {
-      "id": "EchoStretch/kstuff-ng",
-      "full_name": "EchoStretch/kstuff-ng",
-      "name": "kstuff-ng",
-      "title_zh": "kstuff-ng",
-      "summary_zh": "kstuff-ng 是 GitHub 上正在受到关注的开源项目。",
-      "bullets_zh": [
-        "已有超过 1,212 人星标，说明很多人在用或关注",
-        "主要使用 C 开发",
-        "打开项目主页可了解详细用法"
-      ],
-      "category_ids": [
-        "developer"
-      ],
-      "topics": [],
-      "stars": 1212,
-      "stars_delta_7d": 60,
-      "stars_delta_30d": 0,
-      "forks": 45,
-      "language": "C",
-      "homepage": null,
-      "html_url": "https://github.com/EchoStretch/kstuff-ng",
-      "avatar_url": "https://avatars.githubusercontent.com/u/98502641?v=4",
-      "description": null,
-      "source": "trending",
-      "scene": null,
-      "trend_periods": [
-        "week"
-      ],
-      "updated_at": "2026-12-06T20:51:52Z"
+      "updated_at": "2026-12-07T03:52:12Z"
     },
     {
       "id": "seeARMS/keystone",
@@ -357,7 +255,7 @@
       "title_zh": "keystone",
       "summary_zh": "keystone：A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-Engli…",
       "bullets_zh": [
-        "已有超过 1,187 人星标，说明很多人在用或关注",
+        "已有超过 1,213 人星标，说明很多人在用或关注",
         "主要使用 Python 开发",
         "标签：ai-key、computer-vision、home-assistant、homelab"
       ],
@@ -382,10 +280,10 @@
         "unifi-protect",
         "unraid"
       ],
-      "stars": 1187,
-      "stars_delta_7d": 59,
+      "stars": 1213,
+      "stars_delta_7d": 60,
       "stars_delta_30d": 0,
-      "forks": 135,
+      "forks": 138,
       "language": "Python",
       "homepage": "https://keystone.armstr.ng",
       "html_url": "https://github.com/seeARMS/keystone",
@@ -396,49 +294,7 @@
       "trend_periods": [
         "week"
       ],
-      "updated_at": "2026-12-06T22:08:48Z"
-    },
-    {
-      "id": "Wangdev0/ebti",
-      "full_name": "Wangdev0/ebti",
-      "name": "ebti",
-      "title_zh": "ebti",
-      "summary_zh": "ebti：Open-source market event engine. Solana, Robinhood Chain, and file imports be…",
-      "bullets_zh": [
-        "已有超过 1,151 人星标，说明很多人在用或关注",
-        "主要使用 TypeScript 开发",
-        "标签：blockchain、cli、cryptocurrency、defi"
-      ],
-      "category_ids": [
-        "developer"
-      ],
-      "topics": [
-        "blockchain",
-        "cli",
-        "cryptocurrency",
-        "defi",
-        "ethereum",
-        "market-data",
-        "open-source",
-        "solana",
-        "trading",
-        "typescript"
-      ],
-      "stars": 1151,
-      "stars_delta_7d": 57,
-      "stars_delta_30d": 0,
-      "forks": 129,
-      "language": "TypeScript",
-      "homepage": null,
-      "html_url": "https://github.com/Wangdev0/ebti",
-      "avatar_url": "https://avatars.githubusercontent.com/u/289119674?v=4",
-      "description": "Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute.",
-      "source": "trending",
-      "scene": null,
-      "trend_periods": [
-        "week"
-      ],
-      "updated_at": "2026-12-06T13:36:58Z"
+      "updated_at": "2026-12-07T03:33:32Z"
     },
     {
       "id": "MiniMax-AI/MiniMax-M4",
@@ -447,17 +303,17 @@
       "title_zh": "MiniMax-M4",
       "summary_zh": "MiniMax-M4 是 GitHub 上正在受到关注的开源项目。",
       "bullets_zh": [
-        "已有超过 1,102 人星标，说明很多人在用或关注",
+        "已有超过 1,124 人星标，说明很多人在用或关注",
         "打开项目主页可了解详细用法"
       ],
       "category_ids": [
         "developer"
       ],
       "topics": [],
-      "stars": 1102,
-      "stars_delta_7d": 55,
+      "stars": 1124,
+      "stars_delta_7d": 56,
       "stars_delta_30d": 0,
-      "forks": 48,
+      "forks": 50,
       "language": null,
       "homepage": null,
       "html_url": "https://github.com/MiniMax-AI/MiniMax-M4",
@@ -468,38 +324,7 @@
       "trend_periods": [
         "week"
       ],
-      "updated_at": "2026-12-06T21:33:14Z"
-    },
-    {
-      "id": "NebuSec/ArtexPot",
-      "full_name": "NebuSec/ArtexPot",
-      "name": "ArtexPot",
-      "title_zh": "ArtexPot",
-      "summary_zh": "ArtexPot：Honeypots that hack the hacking agent back",
-      "bullets_zh": [
-        "已有超过 1,017 人星标，说明很多人在用或关注",
-        "主要使用 Python 开发",
-        "打开项目主页可了解详细用法"
-      ],
-      "category_ids": [
-        "developer"
-      ],
-      "topics": [],
-      "stars": 1017,
-      "stars_delta_7d": 50,
-      "stars_delta_30d": 0,
-      "forks": 291,
-      "language": "Python",
-      "homepage": null,
-      "html_url": "https://github.com/NebuSec/ArtexPot",
-      "avatar_url": "https://avatars.githubusercontent.com/u/263135446?v=4",
-      "description": "Honeypots that hack the hacking agent back",
-      "source": "trending",
-      "scene": null,
-      "trend_periods": [
-        "week"
-      ],
-      "updated_at": "2026-12-06T22:03:23Z"
+      "updated_at": "2026-12-07T03:44:34Z"
     },
     {
       "id": "RX-003/g1-multiline-research",
@@ -508,7 +333,7 @@
       "title_zh": "g1-multiline-research",
       "summary_zh": "g1-multiline-research：Google One 多商品订阅链路复现笔记：操作手册 + 踩坑清单",
       "bullets_zh": [
-        "目前约有 958 个星标",
+        "目前约有 980 个星标",
         "主要使用 Python 开发",
         "打开项目主页可了解详细用法"
       ],
@@ -516,10 +341,10 @@
         "developer"
       ],
       "topics": [],
-      "stars": 958,
-      "stars_delta_7d": 47,
+      "stars": 980,
+      "stars_delta_7d": 49,
       "stars_delta_30d": 0,
-      "forks": 425,
+      "forks": 434,
       "language": "Python",
       "homepage": null,
       "html_url": "https://github.com/RX-003/g1-multiline-research",
@@ -530,107 +355,7 @@
       "trend_periods": [
         "week"
       ],
-      "updated_at": "2026-12-06T18:35:24Z"
-    },
-    {
-      "id": "antfu/img-auto-parallax",
-      "full_name": "antfu/img-auto-parallax",
-      "name": "img-auto-parallax",
-      "title_zh": "img-auto-parallax",
-      "summary_zh": "img-auto-parallax：An <img> drop-in WebComponent that brings any photo to life with depth and pa…",
-      "bullets_zh": [
-        "目前约有 930 个星标",
-        "主要使用 TypeScript 开发",
-        "标签：depth-estimation、photo-gallery、vgpu、webcomponents"
-      ],
-      "category_ids": [
-        "developer"
-      ],
-      "topics": [
-        "depth-estimation",
-        "photo-gallery",
-        "vgpu",
-        "webcomponents",
-        "webgl",
-        "webgpu"
-      ],
-      "stars": 930,
-      "stars_delta_7d": 46,
-      "stars_delta_30d": 0,
-      "forks": 39,
-      "language": "TypeScript",
-      "homepage": "https://img-auto-parallax.vercel.app",
-      "html_url": "https://github.com/antfu/img-auto-parallax",
-      "avatar_url": "https://avatars.githubusercontent.com/u/11247099?v=4",
-      "description": "An <img> drop-in WebComponent that brings any photo to life with depth and parallax effects, right on the device.",
-      "source": "trending",
-      "scene": null,
-      "trend_periods": [
-        "week"
-      ],
-      "updated_at": "2026-12-06T21:09:22Z"
-    },
-    {
-      "id": "LumineResearch/Lumine2",
-      "full_name": "LumineResearch/Lumine2",
-      "name": "Lumine2",
-      "title_zh": "Lumine2",
-      "summary_zh": "Lumine2 是 GitHub 上正在受到关注的开源项目。",
-      "bullets_zh": [
-        "目前约有 903 个星标",
-        "主要使用 Python 开发",
-        "打开项目主页可了解详细用法"
-      ],
-      "category_ids": [
-        "developer"
-      ],
-      "topics": [],
-      "stars": 903,
-      "stars_delta_7d": 45,
-      "stars_delta_30d": 0,
-      "forks": 98,
-      "language": "Python",
-      "homepage": null,
-      "html_url": "https://github.com/LumineResearch/Lumine2",
-      "avatar_url": "https://avatars.githubusercontent.com/u/363091470?v=4",
-      "description": null,
-      "source": "trending",
-      "scene": null,
-      "trend_periods": [
-        "week"
-      ],
-      "updated_at": "2026-12-06T22:05:44Z"
-    },
-    {
-      "id": "finiteloop/truss",
-      "full_name": "finiteloop/truss",
-      "name": "truss",
-      "title_zh": "truss",
-      "summary_zh": "truss：Truss is a programming language designed for agent-written software",
-      "bullets_zh": [
-        "目前约有 857 个星标",
-        "主要使用 Rust 开发",
-        "打开项目主页可了解详细用法"
-      ],
-      "category_ids": [
-        "developer"
-      ],
-      "topics": [],
-      "stars": 857,
-      "stars_delta_7d": 42,
-      "stars_delta_30d": 0,
-      "forks": 59,
-      "language": "Rust",
-      "homepage": null,
-      "html_url": "https://github.com/finiteloop/truss",
-      "avatar_url": "https://avatars.githubusercontent.com/u/58667?v=4",
-      "description": "Truss is a programming language designed for agent-written software",
-      "source": "trending",
-      "scene": null,
-      "trend_periods": [
-        "week"
-      ],
-      "updated_at": "2026-12-06T21:55:01Z"
+      "updated_at": "2026-12-07T03:41:54Z"
     },
     {
       "id": "google-deepmind/formal-papers",
@@ -639,7 +364,7 @@
       "title_zh": "formal-papers",
       "summary_zh": "formal-papers：Open collection of machine-checked mathematical and computer science formaliz…",
       "bullets_zh": [
-        "目前约有 828 个星标",
+        "目前约有 955 个星标",
         "主要使用 Lean 开发",
         "打开项目主页可了解详细用法"
       ],
@@ -647,10 +372,10 @@
         "developer"
       ],
       "topics": [],
-      "stars": 828,
-      "stars_delta_7d": 41,
+      "stars": 955,
+      "stars_delta_7d": 47,
       "stars_delta_30d": 0,
-      "forks": 85,
+      "forks": 112,
       "language": "Lean",
       "homepage": null,
       "html_url": "https://github.com/google-deepmind/formal-papers",
@@ -661,7 +386,7 @@
       "trend_periods": [
         "week"
       ],
-      "updated_at": "2026-12-06T22:07:26Z"
+      "updated_at": "2026-12-07T03:54:04Z"
     },
     {
       "id": "xikhar/pixelcore",
@@ -670,7 +395,7 @@
       "title_zh": "pixelcore",
       "summary_zh": "pixelcore：An Agent Skill for making pixel art games and animations",
       "bullets_zh": [
-        "目前约有 780 个星标",
+        "目前约有 953 个星标",
         "主要使用 JavaScript 开发",
         "打开项目主页可了解详细用法"
       ],
@@ -678,10 +403,10 @@
         "developer"
       ],
       "topics": [],
-      "stars": 780,
-      "stars_delta_7d": 39,
+      "stars": 953,
+      "stars_delta_7d": 47,
       "stars_delta_30d": 0,
-      "forks": 72,
+      "forks": 93,
       "language": "JavaScript",
       "homepage": null,
       "html_url": "https://github.com/xikhar/pixelcore",
@@ -692,7 +417,80 @@
       "trend_periods": [
         "week"
       ],
-      "updated_at": "2026-12-06T22:06:34Z"
+      "updated_at": "2026-12-07T03:53:42Z"
+    },
+    {
+      "id": "HKUDS/Game-Anything",
+      "full_name": "HKUDS/Game-Anything",
+      "name": "Game-Anything",
+      "title_zh": "Game-Anything",
+      "summary_zh": "Game-Anything：Game-Anything: Play Games. Learn Anything",
+      "bullets_zh": [
+        "目前约有 931 个星标",
+        "主要使用 JavaScript 开发",
+        "标签：agentic-ai、ai-agents、browser-games、edtech"
+      ],
+      "category_ids": [
+        "ai"
+      ],
+      "topics": [
+        "agentic-ai",
+        "ai-agents",
+        "browser-games",
+        "edtech",
+        "game-based-learning",
+        "game-development",
+        "game-generation",
+        "llm",
+        "reinforcement-learning",
+        "rl-environment"
+      ],
+      "stars": 931,
+      "stars_delta_7d": 46,
+      "stars_delta_30d": 0,
+      "forks": 96,
+      "language": "JavaScript",
+      "homepage": "https://agx.cool",
+      "html_url": "https://github.com/HKUDS/Game-Anything",
+      "avatar_url": "https://avatars.githubusercontent.com/u/118165258?v=4",
+      "description": "Game-Anything: Play Games. Learn Anything",
+      "source": "trending",
+      "scene": null,
+      "trend_periods": [
+        "week"
+      ],
+      "updated_at": "2026-12-07T03:54:23Z"
+    },
+    {
+      "id": "DimitriFourny/vibeOS",
+      "full_name": "DimitriFourny/vibeOS",
+      "name": "vibeOS",
+      "title_zh": "vibeOS",
+      "summary_zh": "vibeOS：From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero …",
+      "bullets_zh": [
+        "目前约有 779 个星标",
+        "主要使用 Rust 开发",
+        "打开项目主页可了解详细用法"
+      ],
+      "category_ids": [
+        "developer"
+      ],
+      "topics": [],
+      "stars": 779,
+      "stars_delta_7d": 38,
+      "stars_delta_30d": 0,
+      "forks": 89,
+      "language": "Rust",
+      "homepage": null,
+      "html_url": "https://github.com/DimitriFourny/vibeOS",
+      "avatar_url": "https://avatars.githubusercontent.com/u/17668518?v=4",
+      "description": "From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel.",
+      "source": "trending",
+      "scene": null,
+      "trend_periods": [
+        "week"
+      ],
+      "updated_at": "2026-12-07T03:00:06Z"
     },
     {
       "id": "sarvarbekabdupattoyev/dictator-win",
@@ -701,7 +499,7 @@
       "title_zh": "dictator-win",
       "summary_zh": "dictator-win：Dictator for Windows: an AI agent for your PC that types what you say. Dictat…",
       "bullets_zh": [
-        "目前约有 755 个星标",
+        "目前约有 757 个星标",
         "主要使用 Python 开发",
         "标签：ai-agent、dictation、telegram、whisper"
       ],
@@ -715,7 +513,7 @@
         "whisper",
         "windows"
       ],
-      "stars": 755,
+      "stars": 757,
       "stars_delta_7d": 37,
       "stars_delta_30d": 0,
       "forks": 5,
@@ -729,81 +527,7 @@
       "trend_periods": [
         "week"
       ],
-      "updated_at": "2026-12-06T20:42:11Z"
-    },
-    {
-      "id": "DimitriFourny/vibeOS",
-      "full_name": "DimitriFourny/vibeOS",
-      "name": "vibeOS",
-      "title_zh": "vibeOS",
-      "summary_zh": "vibeOS：From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero …",
-      "bullets_zh": [
-        "目前约有 747 个星标",
-        "主要使用 Rust 开发",
-        "打开项目主页可了解详细用法"
-      ],
-      "category_ids": [
-        "developer"
-      ],
-      "topics": [],
-      "stars": 747,
-      "stars_delta_7d": 37,
-      "stars_delta_30d": 0,
-      "forks": 81,
-      "language": "Rust",
-      "homepage": null,
-      "html_url": "https://github.com/DimitriFourny/vibeOS",
-      "avatar_url": "https://avatars.githubusercontent.com/u/17668518?v=4",
-      "description": "From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel.",
-      "source": "trending",
-      "scene": null,
-      "trend_periods": [
-        "week"
-      ],
-      "updated_at": "2026-12-06T22:04:05Z"
-    },
-    {
-      "id": "3kh0/portal-2",
-      "full_name": "3kh0/portal-2",
-      "name": "portal-2",
-      "title_zh": "portal-2",
-      "summary_zh": "portal-2：The full source code for Portal 2, including some leftovers from Half-Life 2:…",
-      "bullets_zh": [
-        "目前约有 653 个星标",
-        "主要使用 C++ 开发",
-        "标签：half-life、half-life-2、portal-2、portal2"
-      ],
-      "category_ids": [
-        "developer"
-      ],
-      "topics": [
-        "half-life",
-        "half-life-2",
-        "portal-2",
-        "portal2",
-        "steam",
-        "valve",
-        "valve-games",
-        "vpk",
-        "vpk-ecosystem",
-        "vpk-parser",
-        "vpk-viewer"
-      ],
-      "stars": 653,
-      "stars_delta_7d": 32,
-      "stars_delta_30d": 0,
-      "forks": 300,
-      "language": "C++",
-      "homepage": "https://thinkwithportals.com",
-      "html_url": "https://github.com/3kh0/portal-2",
-      "avatar_url": "https://avatars.githubusercontent.com/u/58097612?v=4",
-      "description": "The full source code for Portal 2, including some leftovers from Half-Life 2: Episode Three and other games from Source engine.",
-      "source": "trending",
-      "scene": null,
-      "trend_periods": [
-        "week"
-      ],
-      "updated_at": "2026-12-06T21:27:34Z"
+      "updated_at": "2026-12-07T02:50:42Z"
     },
     {
       "id": "VRonGitHub/RustCord",
@@ -812,7 +536,7 @@
       "title_zh": "RustCord",
       "summary_zh": "RustCord：Lightweight native Discord client for Windows, Linux and macOS, written in Ru…",
       "bullets_zh": [
-        "目前约有 628 个星标",
+        "目前约有 642 个星标",
         "主要使用 Rust 开发",
         "标签：desktop-app、discord、discord-client、egui"
       ],
@@ -832,10 +556,10 @@
         "rust",
         "windows"
       ],
-      "stars": 628,
-      "stars_delta_7d": 31,
+      "stars": 642,
+      "stars_delta_7d": 32,
       "stars_delta_30d": 0,
-      "forks": 77,
+      "forks": 78,
       "language": "Rust",
       "homepage": null,
       "html_url": "https://github.com/VRonGitHub/RustCord",
@@ -846,111 +570,7 @@
       "trend_periods": [
         "week"
       ],
-      "updated_at": "2026-12-06T19:48:16Z"
-    },
-    {
-      "id": "HKUDS/Game-Anything",
-      "full_name": "HKUDS/Game-Anything",
-      "name": "Game-Anything",
-      "title_zh": "Game-Anything",
-      "summary_zh": "Game-Anything：Game-Anything: Play Games. Learn Anything",
-      "bullets_zh": [
-        "目前约有 562 个星标",
-        "主要使用 JavaScript 开发",
-        "标签：agentic-ai、ai-agents、browser-games、edtech"
-      ],
-      "category_ids": [
-        "ai"
-      ],
-      "topics": [
-        "agentic-ai",
-        "ai-agents",
-        "browser-games",
-        "edtech",
-        "game-based-learning",
-        "game-development",
-        "game-generation",
-        "llm",
-        "reinforcement-learning",
-        "rl-environment"
-      ],
-      "stars": 562,
-      "stars_delta_7d": 28,
-      "stars_delta_30d": 0,
-      "forks": 58,
-      "language": "JavaScript",
-      "homepage": "https://agx.cool",
-      "html_url": "https://github.com/HKUDS/Game-Anything",
-      "avatar_url": "https://avatars.githubusercontent.com/u/118165258?v=4",
-      "description": "Game-Anything: Play Games. Learn Anything",
-      "source": "trending",
-      "scene": null,
-      "trend_periods": [
-        "week"
-      ],
-      "updated_at": "2026-12-06T22:11:39Z"
-    },
-    {
-      "id": "huladabang/luci-theme-maofan",
-      "full_name": "huladabang/luci-theme-maofan",
-      "name": "luci-theme-maofan",
-      "title_zh": "luci-theme-maofan",
-      "summary_zh": "luci-theme-maofan：MaoFan（猫点饭）OpenWrt / ImmortalWrt 24.10+ 现代极简主题与家庭网络仪表盘",
-      "bullets_zh": [
-        "目前约有 519 个星标",
-        "主要使用 JavaScript 开发",
-        "打开项目主页可了解详细用法"
-      ],
-      "category_ids": [
-        "developer"
-      ],
-      "topics": [],
-      "stars": 519,
-      "stars_delta_7d": 25,
-      "stars_delta_30d": 0,
-      "forks": 51,
-      "language": "JavaScript",
-      "homepage": "https://mao.fan",
-      "html_url": "https://github.com/huladabang/luci-theme-maofan",
-      "avatar_url": "https://avatars.githubusercontent.com/u/47854242?v=4",
-      "description": "MaoFan（猫点饭）OpenWrt / ImmortalWrt 24.10+ 现代极简主题与家庭网络仪表盘",
-      "source": "trending",
-      "scene": null,
-      "trend_periods": [
-        "week"
-      ],
-      "updated_at": "2026-12-06T19:49:27Z"
-    },
-    {
-      "id": "Kenzamn/lily",
-      "full_name": "Kenzamn/lily",
-      "name": "lily",
-      "title_zh": "lily",
-      "summary_zh": "lily 是 GitHub 上正在受到关注的开源项目。",
-      "bullets_zh": [
-        "目前约有 511 个星标",
-        "主要使用 HTML 开发",
-        "打开项目主页可了解详细用法"
-      ],
-      "category_ids": [
-        "developer"
-      ],
-      "topics": [],
-      "stars": 511,
-      "stars_delta_7d": 25,
-      "stars_delta_30d": 0,
-      "forks": 115,
-      "language": "HTML",
-      "homepage": null,
-      "html_url": "https://github.com/Kenzamn/lily",
-      "avatar_url": "https://avatars.githubusercontent.com/u/119923307?v=4",
-      "description": null,
-      "source": "trending",
-      "scene": null,
-      "trend_periods": [
-        "week"
-      ],
-      "updated_at": "2026-12-06T21:50:56Z"
+      "updated_at": "2026-12-07T03:05:27Z"
     },
     {
       "id": "atomsprout/vphone-windows",
@@ -959,7 +579,7 @@
       "title_zh": "vphone-windows",
       "summary_zh": "vphone-windows：Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone …",
       "bullets_zh": [
-        "目前约有 508 个星标",
+        "目前约有 632 个星标",
         "主要使用 PowerShell 开发",
         "标签：arm64、emulator、ios、iphone"
       ],
@@ -980,10 +600,10 @@
         "vulkan",
         "windows"
       ],
-      "stars": 508,
-      "stars_delta_7d": 25,
+      "stars": 632,
+      "stars_delta_7d": 31,
       "stars_delta_30d": 0,
-      "forks": 44,
+      "forks": 56,
       "language": "PowerShell",
       "homepage": "https://atomsprout.com/vphone-windows/",
       "html_url": "https://github.com/atomsprout/vphone-windows",
@@ -994,7 +614,38 @@
       "trend_periods": [
         "week"
       ],
-      "updated_at": "2026-12-06T22:10:54Z"
+      "updated_at": "2026-12-07T03:54:29Z"
+    },
+    {
+      "id": "huladabang/luci-theme-maofan",
+      "full_name": "huladabang/luci-theme-maofan",
+      "name": "luci-theme-maofan",
+      "title_zh": "luci-theme-maofan",
+      "summary_zh": "luci-theme-maofan：MaoFan（猫点饭）OpenWrt / ImmortalWrt 24.10+ 现代极简主题与家庭网络仪表盘",
+      "bullets_zh": [
+        "目前约有 547 个星标",
+        "主要使用 JavaScript 开发",
+        "打开项目主页可了解详细用法"
+      ],
+      "category_ids": [
+        "developer"
+      ],
+      "topics": [],
+      "stars": 547,
+      "stars_delta_7d": 27,
+      "stars_delta_30d": 0,
+      "forks": 54,
+      "language": "JavaScript",
+      "homepage": "https://mao.fan",
+      "html_url": "https://github.com/huladabang/luci-theme-maofan",
+      "avatar_url": "https://avatars.githubusercontent.com/u/47854242?v=4",
+      "description": "MaoFan（猫点饭）OpenWrt / ImmortalWrt 24.10+ 现代极简主题与家庭网络仪表盘",
+      "source": "trending",
+      "scene": null,
+      "trend_periods": [
+        "week"
+      ],
+      "updated_at": "2026-12-07T03:43:17Z"
     },
     {
       "id": "vercel-labs/tui",
@@ -1003,7 +654,7 @@
       "title_zh": "tui",
       "summary_zh": "tui：Fast terminal apps in TypeScript, compiled to native",
       "bullets_zh": [
-        "目前约有 503 个星标",
+        "目前约有 519 个星标",
         "主要使用 TypeScript 开发",
         "打开项目主页可了解详细用法"
       ],
@@ -1011,10 +662,10 @@
         "developer"
       ],
       "topics": [],
-      "stars": 503,
+      "stars": 519,
       "stars_delta_7d": 25,
       "stars_delta_30d": 0,
-      "forks": 22,
+      "forks": 23,
       "language": "TypeScript",
       "homepage": "https://tui-sdk.dev",
       "html_url": "https://github.com/vercel-labs/tui",
@@ -1025,60 +676,390 @@
       "trend_periods": [
         "week"
       ],
-      "updated_at": "2026-12-06T22:06:06Z"
+      "updated_at": "2026-12-07T03:31:22Z"
     },
     {
-      "id": "xuliang2024/wechat-notify-agent",
-      "full_name": "xuliang2024/wechat-notify-agent",
-      "name": "wechat-notify-agent",
-      "title_zh": "wechat-notify-agent",
-      "summary_zh": "wechat-notify-agent：企业微信推送与微信通知网关（Server酱 / PushPlus 开源替代）— Claude Code / AI Agent 一条 HTTP 发消息直达个…",
+      "id": "Kenzamn/lily",
+      "full_name": "Kenzamn/lily",
+      "name": "lily",
+      "title_zh": "lily",
+      "summary_zh": "lily 是 GitHub 上正在受到关注的开源项目。",
       "bullets_zh": [
-        "目前约有 491 个星标",
-        "主要使用 Python 开发",
-        "标签：ai-agent、claude-code、codex、cursor"
+        "目前约有 515 个星标",
+        "主要使用 HTML 开发",
+        "打开项目主页可了解详细用法"
       ],
       "category_ids": [
-        "life",
         "developer"
       ],
-      "topics": [
-        "ai-agent",
-        "claude-code",
-        "codex",
-        "cursor",
-        "docker",
-        "notifications",
-        "push-notification",
-        "pushplus",
-        "python",
-        "self-hosted",
-        "serverchan",
-        "webhook",
-        "wechat",
-        "wechat-notify",
-        "wechat-push",
-        "wechat-work",
-        "wecom",
-        "wecom-push",
-        "wecomchan",
-        "weixin"
-      ],
-      "stars": 491,
-      "stars_delta_7d": 24,
+      "topics": [],
+      "stars": 515,
+      "stars_delta_7d": 25,
       "stars_delta_30d": 0,
-      "forks": 61,
-      "language": "Python",
-      "homepage": "https://botcall.me",
-      "html_url": "https://github.com/xuliang2024/wechat-notify-agent",
-      "avatar_url": "https://avatars.githubusercontent.com/u/3852922?v=4",
-      "description": "企业微信推送与微信通知网关（Server酱 / PushPlus 开源替代）— Claude Code / AI Agent 一条 HTTP 发消息直达个人微信 | Self-hosted WeCom / WeChat notification & push gateway",
+      "forks": 115,
+      "language": "HTML",
+      "homepage": null,
+      "html_url": "https://github.com/Kenzamn/lily",
+      "avatar_url": "https://avatars.githubusercontent.com/u/119923307?v=4",
+      "description": null,
       "source": "trending",
       "scene": null,
       "trend_periods": [
         "week"
       ],
-      "updated_at": "2026-12-06T18:42:15Z"
+      "updated_at": "2026-12-07T00:13:13Z"
+    },
+    {
+      "id": "l0K1ngg/how-to-train-your-gpt-zh",
+      "full_name": "l0K1ngg/how-to-train-your-gpt-zh",
+      "name": "how-to-train-your-gpt-zh",
+      "title_zh": "how-to-train-your-gpt-zh",
+      "summary_zh": "how-to-train-your-gpt-zh：How to Train Your GPT 中文版：从零手写一个 GPT（分词、注意力、训练、推理、LoRA/QLoRA/DPO 微调），每行代码都有中文注释",
+      "bullets_zh": [
+        "目前约有 493 个星标",
+        "主要使用 Jupyter Notebook 开发",
+        "标签：chinese、deep-learning、from-scratch、gpt"
+      ],
+      "category_ids": [
+        "ai",
+        "learning"
+      ],
+      "topics": [
+        "chinese",
+        "deep-learning",
+        "from-scratch",
+        "gpt",
+        "llm",
+        "lora",
+        "pytorch",
+        "transformer",
+        "tutorial"
+      ],
+      "stars": 493,
+      "stars_delta_7d": 24,
+      "stars_delta_30d": 0,
+      "forks": 43,
+      "language": "Jupyter Notebook",
+      "homepage": "https://space.bilibili.com/20607571",
+      "html_url": "https://github.com/l0K1ngg/how-to-train-your-gpt-zh",
+      "avatar_url": "https://avatars.githubusercontent.com/u/91655766?v=4",
+      "description": "How to Train Your GPT 中文版：从零手写一个 GPT（分词、注意力、训练、推理、LoRA/QLoRA/DPO 微调），每行代码都有中文注释",
+      "source": "trending",
+      "scene": null,
+      "trend_periods": [
+        "week"
+      ],
+      "updated_at": "2026-12-07T03:52:10Z"
+    },
+    {
+      "id": "datawhalechina/how-agentic",
+      "full_name": "datawhalechina/how-agentic",
+      "name": "how-agentic",
+      "title_zh": "how-agentic",
+      "summary_zh": "how-agentic：📚 《从零开始设计智能体》",
+      "bullets_zh": [
+        "目前约有 462 个星标",
+        "主要使用 Python 开发",
+        "打开项目主页可了解详细用法"
+      ],
+      "category_ids": [
+        "developer"
+      ],
+      "topics": [],
+      "stars": 462,
+      "stars_delta_7d": 23,
+      "stars_delta_30d": 0,
+      "forks": 38,
+      "language": "Python",
+      "homepage": null,
+      "html_url": "https://github.com/datawhalechina/how-agentic",
+      "avatar_url": "https://avatars.githubusercontent.com/u/46047812?v=4",
+      "description": "📚 《从零开始设计智能体》",
+      "source": "trending",
+      "scene": null,
+      "trend_periods": [
+        "week"
+      ],
+      "updated_at": "2026-12-07T03:54:43Z"
+    },
+    {
+      "id": "viante-ai/free-face-recognition",
+      "full_name": "viante-ai/free-face-recognition",
+      "name": "free-face-recognition",
+      "title_zh": "free-face-recognition",
+      "summary_zh": "free-face-recognition：face recognition, face recognition sdk, face detection, face match, face attr…",
+      "bullets_zh": [
+        "目前约有 455 个星标",
+        "主要使用 Python 开发",
+        "打开项目主页可了解详细用法"
+      ],
+      "category_ids": [
+        "developer"
+      ],
+      "topics": [],
+      "stars": 455,
+      "stars_delta_7d": 22,
+      "stars_delta_30d": 0,
+      "forks": 353,
+      "language": "Python",
+      "homepage": null,
+      "html_url": "https://github.com/viante-ai/free-face-recognition",
+      "avatar_url": "https://avatars.githubusercontent.com/u/362051346?v=4",
+      "description": "face recognition, face recognition sdk, face detection, face match, face attributes, open source face recognition",
+      "source": "trending",
+      "scene": null,
+      "trend_periods": [
+        "week"
+      ],
+      "updated_at": "2026-12-06T13:08:17Z"
+    },
+    {
+      "id": "BilibiliSponsorBlock/plugin",
+      "full_name": "BilibiliSponsorBlock/plugin",
+      "name": "plugin",
+      "title_zh": "plugin",
+      "summary_zh": "plugin：小电视空降助手（Re 复活版？）",
+      "bullets_zh": [
+        "目前约有 436 个星标",
+        "主要使用 TypeScript 开发",
+        "打开项目主页可了解详细用法"
+      ],
+      "category_ids": [
+        "developer"
+      ],
+      "topics": [],
+      "stars": 436,
+      "stars_delta_7d": 21,
+      "stars_delta_30d": 0,
+      "forks": 33,
+      "language": "TypeScript",
+      "homepage": "https://bsb.prts.cc",
+      "html_url": "https://github.com/BilibiliSponsorBlock/plugin",
+      "avatar_url": "https://avatars.githubusercontent.com/u/365128638?v=4",
+      "description": "小电视空降助手（Re 复活版？）",
+      "source": "trending",
+      "scene": null,
+      "trend_periods": [
+        "week"
+      ],
+      "updated_at": "2026-12-07T03:43:33Z"
+    },
+    {
+      "id": "nvdriver/nvdriver-windows",
+      "full_name": "nvdriver/nvdriver-windows",
+      "name": "nvdriver-windows",
+      "title_zh": "nvdriver-windows",
+      "summary_zh": "nvdriver-windows：The Official Unofficial NVIDIA Windows Driver — 100% Rust, clean-room, open-s…",
+      "bullets_zh": [
+        "目前约有 417 个星标",
+        "主要使用 Rust 开发",
+        "标签：driver、gpu、no-std、nvdriver"
+      ],
+      "category_ids": [
+        "developer"
+      ],
+      "topics": [
+        "driver",
+        "gpu",
+        "no-std",
+        "nvdriver",
+        "open-source",
+        "rust",
+        "wddm",
+        "windows"
+      ],
+      "stars": 417,
+      "stars_delta_7d": 20,
+      "stars_delta_30d": 0,
+      "forks": 20,
+      "language": "Rust",
+      "homepage": null,
+      "html_url": "https://github.com/nvdriver/nvdriver-windows",
+      "avatar_url": "https://avatars.githubusercontent.com/u/364642596?v=4",
+      "description": "The Official Unofficial NVIDIA Windows Driver — 100% Rust, clean-room, open-source driver for CUDA, Desktop & Gaming built on nvdriver",
+      "source": "trending",
+      "scene": null,
+      "trend_periods": [
+        "week"
+      ],
+      "updated_at": "2026-12-07T03:50:14Z"
+    },
+    {
+      "id": "MiniMax-AI/MFlashKV",
+      "full_name": "MiniMax-AI/MFlashKV",
+      "name": "MFlashKV",
+      "title_zh": "MFlashKV",
+      "summary_zh": "MFlashKV 是 GitHub 上正在受到关注的开源项目。",
+      "bullets_zh": [
+        "目前约有 414 个星标",
+        "主要使用 C++ 开发",
+        "打开项目主页可了解详细用法"
+      ],
+      "category_ids": [
+        "developer"
+      ],
+      "topics": [],
+      "stars": 414,
+      "stars_delta_7d": 20,
+      "stars_delta_30d": 0,
+      "forks": 34,
+      "language": "C++",
+      "homepage": null,
+      "html_url": "https://github.com/MiniMax-AI/MFlashKV",
+      "avatar_url": "https://avatars.githubusercontent.com/u/194880281?v=4",
+      "description": null,
+      "source": "trending",
+      "scene": null,
+      "trend_periods": [
+        "week"
+      ],
+      "updated_at": "2026-12-07T03:51:06Z"
+    },
+    {
+      "id": "coytx/gora",
+      "full_name": "coytx/gora",
+      "name": "gora",
+      "title_zh": "gora",
+      "summary_zh": "gora：A whole AI team. In one app, on your server. Made in Armenia and Russia.",
+      "bullets_zh": [
+        "目前约有 412 个星标",
+        "主要使用 TypeScript 开发",
+        "打开项目主页可了解详细用法"
+      ],
+      "category_ids": [
+        "developer"
+      ],
+      "topics": [],
+      "stars": 412,
+      "stars_delta_7d": 20,
+      "stars_delta_30d": 0,
+      "forks": 2,
+      "language": "TypeScript",
+      "homepage": null,
+      "html_url": "https://github.com/coytx/gora",
+      "avatar_url": "https://avatars.githubusercontent.com/u/365248309?v=4",
+      "description": "A whole AI team. In one app, on your server. Made in Armenia and Russia.",
+      "source": "trending",
+      "scene": null,
+      "trend_periods": [
+        "week"
+      ],
+      "updated_at": "2026-12-07T00:10:00Z"
+    },
+    {
+      "id": "matheusmongarde/zapflow",
+      "full_name": "matheusmongarde/zapflow",
+      "name": "zapflow",
+      "title_zh": "zapflow",
+      "summary_zh": "zapflow：🤖 Seu WhatsApp virou CRM. Grátis e open source: atendimento, funil Kanban, Pi…",
+      "bullets_zh": [
+        "目前约有 409 个星标",
+        "主要使用 JavaScript 开发",
+        "标签：ai-agents、baileys、brasil、chatbot"
+      ],
+      "category_ids": [
+        "ai",
+        "life"
+      ],
+      "topics": [
+        "ai-agents",
+        "baileys",
+        "brasil",
+        "chatbot",
+        "claude",
+        "crm",
+        "kanban",
+        "mcp",
+        "nodejs",
+        "open-source",
+        "openai",
+        "pix",
+        "react",
+        "self-hosted",
+        "sqlite",
+        "typescript",
+        "whatsapp",
+        "whatsapp-api",
+        "whatsapp-bot",
+        "whatsapp-crm"
+      ],
+      "stars": 409,
+      "stars_delta_7d": 20,
+      "stars_delta_30d": 0,
+      "forks": 117,
+      "language": "JavaScript",
+      "homepage": null,
+      "html_url": "https://github.com/matheusmongarde/zapflow",
+      "avatar_url": "https://avatars.githubusercontent.com/u/215304812?v=4",
+      "description": "🤖 Seu WhatsApp virou CRM. Grátis e open source: atendimento, funil Kanban, Pix, agenda e agentes de IA (Claude, GPT, Gemini) rodando no seu PC ou VPS.",
+      "source": "trending",
+      "scene": null,
+      "trend_periods": [
+        "week"
+      ],
+      "updated_at": "2026-12-07T03:21:23Z"
+    },
+    {
+      "id": "PIE-xu/WCDuoGlass",
+      "full_name": "PIE-xu/WCDuoGlass",
+      "name": "WCDuoGlass",
+      "title_zh": "WCDuoGlass",
+      "summary_zh": "WCDuoGlass：在非 iPhone Duo 的直板机上，用数据层方式打开微信 8.0.81 的液态玻璃（Liquid Glass）界面。",
+      "bullets_zh": [
+        "目前约有 370 个星标",
+        "主要使用 Objective-C 开发",
+        "打开项目主页可了解详细用法"
+      ],
+      "category_ids": [
+        "developer"
+      ],
+      "topics": [],
+      "stars": 370,
+      "stars_delta_7d": 18,
+      "stars_delta_30d": 0,
+      "forks": 32,
+      "language": "Objective-C",
+      "homepage": null,
+      "html_url": "https://github.com/PIE-xu/WCDuoGlass",
+      "avatar_url": "https://avatars.githubusercontent.com/u/62323458?v=4",
+      "description": "在非 iPhone Duo 的直板机上，用数据层方式打开微信 8.0.81 的液态玻璃（Liquid Glass）界面。",
+      "source": "trending",
+      "scene": null,
+      "trend_periods": [
+        "week"
+      ],
+      "updated_at": "2026-12-07T03:45:55Z"
+    },
+    {
+      "id": "TelegramMessenger/Dictator",
+      "full_name": "TelegramMessenger/Dictator",
+      "name": "Dictator",
+      "title_zh": "Dictator",
+      "summary_zh": "Dictator 是 GitHub 上正在受到关注的开源项目。",
+      "bullets_zh": [
+        "目前约有 355 个星标",
+        "主要使用 Swift 开发",
+        "打开项目主页可了解详细用法"
+      ],
+      "category_ids": [
+        "developer"
+      ],
+      "topics": [],
+      "stars": 355,
+      "stars_delta_7d": 17,
+      "stars_delta_30d": 0,
+      "forks": 38,
+      "language": "Swift",
+      "homepage": null,
+      "html_url": "https://github.com/TelegramMessenger/Dictator",
+      "avatar_url": "https://avatars.githubusercontent.com/u/22377696?v=4",
+      "description": null,
+      "source": "trending",
+      "scene": null,
+      "trend_periods": [
+        "week"
+      ],
+      "updated_at": "2026-12-07T03:01:51Z"
     }
   ],
   "month": [
@@ -1089,7 +1070,7 @@
       "title_zh": "rust-anything",
       "summary_zh": "rust-anything：Rewrite your app in Rust, piece by piece, checked against the original at eve…",
       "bullets_zh": [
-        "已有超过 14,665 人星标，说明很多人在用或关注",
+        "已有超过 14,733 人星标，说明很多人在用或关注",
         "主要使用 Rust 开发",
         "标签：agent-skills、claude-code、cli、code-migration"
       ],
@@ -1118,10 +1099,10 @@
         "rust",
         "typescript"
       ],
-      "stars": 14665,
+      "stars": 14733,
       "stars_delta_7d": 0,
-      "stars_delta_30d": 1466,
-      "forks": 1244,
+      "stars_delta_30d": 1473,
+      "forks": 1254,
       "language": "Rust",
       "homepage": "https://rustanything.ai",
       "html_url": "https://github.com/erkamyaman/rust-anything",
@@ -1132,56 +1113,7 @@
       "trend_periods": [
         "month"
       ],
-      "updated_at": "2026-12-06T22:08:01Z"
-    },
-    {
-      "id": "ersinkoc/phonebox",
-      "full_name": "ersinkoc/phonebox",
-      "name": "phonebox",
-      "title_zh": "phonebox",
-      "summary_zh": "phonebox：Turn an old Android phone into a customizable desk panel and touch control de…",
-      "bullets_zh": [
-        "已有超过 13,049 人星标，说明很多人在用或关注",
-        "主要使用 JavaScript 开发",
-        "标签：android、claude-code、codex、dashboard"
-      ],
-      "category_ids": [
-        "life"
-      ],
-      "topics": [
-        "android",
-        "claude-code",
-        "codex",
-        "dashboard",
-        "desk-panel",
-        "dotnet",
-        "home-assistant",
-        "linux",
-        "macos",
-        "old-phone",
-        "smart-stack",
-        "stream-deck",
-        "system-monitor",
-        "tailscale",
-        "webhooks",
-        "widgets",
-        "windows"
-      ],
-      "stars": 13049,
-      "stars_delta_7d": 0,
-      "stars_delta_30d": 1304,
-      "forks": 1315,
-      "language": "JavaScript",
-      "homepage": "https://ersinkoc.github.io/phonebox/",
-      "html_url": "https://github.com/ersinkoc/phonebox",
-      "avatar_url": "https://avatars.githubusercontent.com/u/408479?v=4",
-      "description": "Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widgets and 30 templates for system stats, AI coding, media and automation, in 13 languages. USB or paired Wi-Fi. No cloud required.",
-      "source": "trending",
-      "scene": null,
-      "trend_periods": [
-        "month"
-      ],
-      "updated_at": "2026-12-06T22:09:59Z"
+      "updated_at": "2026-12-07T03:48:59Z"
     },
     {
       "id": "wrong-nebula/forma",
@@ -1190,7 +1122,7 @@
       "title_zh": "forma",
       "summary_zh": "forma：A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep…",
       "bullets_zh": [
-        "已有超过 11,117 人星标，说明很多人在用或关注",
+        "已有超过 11,470 人星标，说明很多人在用或关注",
         "主要使用 Rust 开发",
         "标签：3d、3mf、ai-agents、cad"
       ],
@@ -1207,10 +1139,10 @@
         "rust",
         "step"
       ],
-      "stars": 11117,
-      "stars_delta_7d": 555,
-      "stars_delta_30d": 1111,
-      "forks": 894,
+      "stars": 11470,
+      "stars_delta_7d": 573,
+      "stars_delta_30d": 1147,
+      "forks": 934,
       "language": "Rust",
       "homepage": null,
       "html_url": "https://github.com/wrong-nebula/forma",
@@ -1221,7 +1153,7 @@
       "trend_periods": [
         "month"
       ],
-      "updated_at": "2026-12-06T22:08:26Z"
+      "updated_at": "2026-12-07T03:54:34Z"
     },
     {
       "id": "huami1314/GestaltX",
@@ -1230,7 +1162,7 @@
       "title_zh": "GestaltX",
       "summary_zh": "GestaltX：An MobileGestalt editor for iOS 27.x, featuring region-code tweaks, device pr…",
       "bullets_zh": [
-        "已有超过 9,382 人星标，说明很多人在用或关注",
+        "已有超过 9,389 人星标，说明很多人在用或关注",
         "主要使用 Swift 开发",
         "打开项目主页可了解详细用法"
       ],
@@ -1238,10 +1170,10 @@
         "developer"
       ],
       "topics": [],
-      "stars": 9382,
+      "stars": 9389,
       "stars_delta_7d": 0,
       "stars_delta_30d": 938,
-      "forks": 2799,
+      "forks": 2800,
       "language": "Swift",
       "homepage": null,
       "html_url": "https://github.com/huami1314/GestaltX",
@@ -1252,7 +1184,7 @@
       "trend_periods": [
         "month"
       ],
-      "updated_at": "2026-12-06T21:02:30Z"
+      "updated_at": "2026-12-07T03:31:54Z"
     },
     {
       "id": "4lwayz/portwatch-vi",
@@ -1261,7 +1193,7 @@
       "title_zh": "portwatch-vi",
       "summary_zh": "portwatch-vi：Does GTA VI run on PC yet? A live tracker of community recompilation and emul…",
       "bullets_zh": [
-        "已有超过 8,671 人星标，说明很多人在用或关注",
+        "已有超过 8,697 人星标，说明很多人在用或关注",
         "主要使用 JavaScript 开发",
         "打开项目主页可了解详细用法"
       ],
@@ -1269,10 +1201,10 @@
         "developer"
       ],
       "topics": [],
-      "stars": 8671,
+      "stars": 8697,
       "stars_delta_7d": 0,
-      "stars_delta_30d": 867,
-      "forks": 259,
+      "stars_delta_30d": 869,
+      "forks": 260,
       "language": "JavaScript",
       "homepage": "portwatch-vi.xyz",
       "html_url": "https://github.com/4lwayz/portwatch-vi",
@@ -1283,7 +1215,7 @@
       "trend_periods": [
         "month"
       ],
-      "updated_at": "2026-12-06T22:06:26Z"
+      "updated_at": "2026-12-07T03:40:51Z"
     },
     {
       "id": "Hut-hzf/ung220z-tool",
@@ -1292,7 +1224,7 @@
       "title_zh": "ung220z-tool",
       "summary_zh": "ung220z-tool：ung220z-tool 是一个针对 UNG220Z，另含中兴/烽火/华为/九联多厂商适配、固件指纹识别与分家族排障建议的一键凭据提取工具，仅限在你自己的…",
       "bullets_zh": [
-        "已有超过 7,475 人星标，说明很多人在用或关注",
+        "已有超过 7,493 人星标，说明很多人在用或关注",
         "主要使用 Python 开发",
         "打开项目主页可了解详细用法"
       ],
@@ -1300,10 +1232,10 @@
         "developer"
       ],
       "topics": [],
-      "stars": 7475,
+      "stars": 7493,
       "stars_delta_7d": 0,
-      "stars_delta_30d": 747,
-      "forks": 1604,
+      "stars_delta_30d": 749,
+      "forks": 1605,
       "language": "Python",
       "homepage": null,
       "html_url": "https://github.com/Hut-hzf/ung220z-tool",
@@ -1314,7 +1246,7 @@
       "trend_periods": [
         "month"
       ],
-      "updated_at": "2026-12-06T22:09:20Z"
+      "updated_at": "2026-12-07T03:34:38Z"
     },
     {
       "id": "nvdriver/nvdriver",
@@ -1323,7 +1255,7 @@
       "title_zh": "nvdriver",
       "summary_zh": "nvdriver 是 GitHub 上正在受到关注的开源项目。",
       "bullets_zh": [
-        "已有超过 7,322 人星标，说明很多人在用或关注",
+        "已有超过 7,368 人星标，说明很多人在用或关注",
         "主要使用 Rust 开发",
         "打开项目主页可了解详细用法"
       ],
@@ -1331,10 +1263,10 @@
         "developer"
       ],
       "topics": [],
-      "stars": 7322,
+      "stars": 7368,
       "stars_delta_7d": 0,
-      "stars_delta_30d": 732,
-      "forks": 934,
+      "stars_delta_30d": 736,
+      "forks": 942,
       "language": "Rust",
       "homepage": null,
       "html_url": "https://github.com/nvdriver/nvdriver",
@@ -1345,7 +1277,7 @@
       "trend_periods": [
         "month"
       ],
-      "updated_at": "2026-12-06T22:10:32Z"
+      "updated_at": "2026-12-07T03:53:25Z"
     },
     {
       "id": "EL4CTEO/fast-anything",
@@ -1354,7 +1286,7 @@
       "title_zh": "fast-anything",
       "summary_zh": "fast-anything：Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port …",
       "bullets_zh": [
-        "已有超过 6,802 人星标，说明很多人在用或关注",
+        "已有超过 6,838 人星标，说明很多人在用或关注",
         "主要使用 Rust 开发",
         "标签：agent-skills、ai-agents、claude-code、claude-code-plugin"
       ],
@@ -1383,10 +1315,10 @@
         "rust",
         "typescript"
       ],
-      "stars": 6802,
+      "stars": 6838,
       "stars_delta_7d": 0,
-      "stars_delta_30d": 680,
-      "forks": 535,
+      "stars_delta_30d": 683,
+      "forks": 539,
       "language": "Rust",
       "homepage": "https://fastanything.com",
       "html_url": "https://github.com/EL4CTEO/fast-anything",
@@ -1397,7 +1329,7 @@
       "trend_periods": [
         "month"
       ],
-      "updated_at": "2026-12-06T22:03:07Z"
+      "updated_at": "2026-12-07T03:54:31Z"
     },
     {
       "id": "pithings/unkernel",
@@ -1406,7 +1338,7 @@
       "title_zh": "unkernel",
       "summary_zh": "unkernel：A real Linux kernel, compiled to WebAssembly. It boots to a shell in less tha…",
       "bullets_zh": [
-        "已有超过 6,622 人星标，说明很多人在用或关注",
+        "已有超过 6,656 人星标，说明很多人在用或关注",
         "主要使用 TypeScript 开发",
         "打开项目主页可了解详细用法"
       ],
@@ -1414,10 +1346,10 @@
         "developer"
       ],
       "topics": [],
-      "stars": 6622,
+      "stars": 6656,
       "stars_delta_7d": 0,
-      "stars_delta_30d": 662,
-      "forks": 512,
+      "stars_delta_30d": 665,
+      "forks": 516,
       "language": "TypeScript",
       "homepage": "https://unkernel.dev",
       "html_url": "https://github.com/pithings/unkernel",
@@ -1428,7 +1360,7 @@
       "trend_periods": [
         "month"
       ],
-      "updated_at": "2026-12-06T21:31:09Z"
+      "updated_at": "2026-12-07T03:14:18Z"
     },
     {
       "id": "krisgfx9/Wireless-Device-Battery-Monitor",
@@ -1437,7 +1369,7 @@
       "title_zh": "Wireless-Device-Battery-Monitor",
       "summary_zh": "Wireless-Device-Battery-Monitor：Show the battery level of wireless mice, headsets, keyboards and controllers …",
       "bullets_zh": [
-        "已有超过 6,425 人星标，说明很多人在用或关注",
+        "已有超过 6,449 人星标，说明很多人在用或关注",
         "主要使用 C++ 开发",
         "打开项目主页可了解详细用法"
       ],
@@ -1445,10 +1377,10 @@
         "developer"
       ],
       "topics": [],
-      "stars": 6425,
+      "stars": 6449,
       "stars_delta_7d": 0,
-      "stars_delta_30d": 642,
-      "forks": 547,
+      "stars_delta_30d": 644,
+      "forks": 551,
       "language": "C++",
       "homepage": null,
       "html_url": "https://github.com/krisgfx9/Wireless-Device-Battery-Monitor",
@@ -1459,7 +1391,7 @@
       "trend_periods": [
         "month"
       ],
-      "updated_at": "2026-12-06T21:58:21Z"
+      "updated_at": "2026-12-07T03:50:32Z"
     },
     {
       "id": "alesha-pro/llm.asm",
@@ -1468,7 +1400,7 @@
       "title_zh": "llm.asm",
       "summary_zh": "llm.asm：Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS ru…",
       "bullets_zh": [
-        "已有超过 6,362 人星标，说明很多人在用或关注",
+        "已有超过 6,423 人星标，说明很多人在用或关注",
         "主要使用 Assembly 开发",
         "标签：assembly、avx2、bare-metal、gpu"
       ],
@@ -1491,10 +1423,10 @@
         "transformer",
         "x86-64"
       ],
-      "stars": 6362,
+      "stars": 6423,
       "stars_delta_7d": 0,
-      "stars_delta_30d": 636,
-      "forks": 933,
+      "stars_delta_30d": 642,
+      "forks": 941,
       "language": "Assembly",
       "homepage": null,
       "html_url": "https://github.com/alesha-pro/llm.asm",
@@ -1505,7 +1437,38 @@
       "trend_periods": [
         "month"
       ],
-      "updated_at": "2026-12-06T22:09:30Z"
+      "updated_at": "2026-12-07T03:47:27Z"
+    },
+    {
+      "id": "larpcity/larp",
+      "full_name": "larpcity/larp",
+      "name": "larp",
+      "title_zh": "larp",
+      "summary_zh": "larp：larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibilit…",
+      "bullets_zh": [
+        "已有超过 6,311 人星标，说明很多人在用或关注",
+        "主要使用 HLSL 开发",
+        "打开项目主页可了解详细用法"
+      ],
+      "category_ids": [
+        "developer"
+      ],
+      "topics": [],
+      "stars": 6311,
+      "stars_delta_7d": 315,
+      "stars_delta_30d": 631,
+      "forks": 1156,
+      "language": "HLSL",
+      "homepage": null,
+      "html_url": "https://github.com/larpcity/larp",
+      "avatar_url": "https://avatars.githubusercontent.com/u/365798485?v=4",
+      "description": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
+      "source": "trending",
+      "scene": null,
+      "trend_periods": [
+        "month"
+      ],
+      "updated_at": "2026-12-07T03:54:33Z"
     },
     {
       "id": "simplexai-labs/linger",
@@ -1514,7 +1477,7 @@
       "title_zh": "linger",
       "summary_zh": "linger：Linger is An Open-Source Personal Agent That Runs Fully on Your PC. We aim to…",
       "bullets_zh": [
-        "已有超过 6,292 人星标，说明很多人在用或关注",
+        "已有超过 6,307 人星标，说明很多人在用或关注",
         "主要使用 TypeScript 开发",
         "标签：agent-teams、ai-agent、desktop-app、local-ai"
       ],
@@ -1537,10 +1500,10 @@
         "self-hosted",
         "voice-assistant"
       ],
-      "stars": 6292,
+      "stars": 6307,
       "stars_delta_7d": 0,
-      "stars_delta_30d": 629,
-      "forks": 558,
+      "stars_delta_30d": 630,
+      "forks": 559,
       "language": "TypeScript",
       "homepage": "https://heylinger.com",
       "html_url": "https://github.com/simplexai-labs/linger",
@@ -1551,7 +1514,7 @@
       "trend_periods": [
         "month"
       ],
-      "updated_at": "2026-12-06T21:43:39Z"
+      "updated_at": "2026-12-07T03:48:20Z"
     },
     {
       "id": "Eynnzerr/TelemetryCleaner",
@@ -1560,7 +1523,7 @@
       "title_zh": "TelemetryCleaner",
       "summary_zh": "TelemetryCleaner：基于 Shizuku 免 Root 清除国产安卓 SystemHelper、RegService 等系统预装隐私数据收集模块",
       "bullets_zh": [
-        "已有超过 5,993 人星标，说明很多人在用或关注",
+        "已有超过 6,039 人星标，说明很多人在用或关注",
         "主要使用 Kotlin 开发",
         "打开项目主页可了解详细用法"
       ],
@@ -1568,10 +1531,10 @@
         "developer"
       ],
       "topics": [],
-      "stars": 5993,
+      "stars": 6039,
       "stars_delta_7d": 0,
-      "stars_delta_30d": 599,
-      "forks": 379,
+      "stars_delta_30d": 603,
+      "forks": 381,
       "language": "Kotlin",
       "homepage": null,
       "html_url": "https://github.com/Eynnzerr/TelemetryCleaner",
@@ -1582,38 +1545,7 @@
       "trend_periods": [
         "month"
       ],
-      "updated_at": "2026-12-06T21:29:14Z"
-    },
-    {
-      "id": "AFK-surf/xnulinux",
-      "full_name": "AFK-surf/xnulinux",
-      "name": "xnulinux",
-      "title_zh": "xnulinux",
-      "summary_zh": "xnulinux：XNU as a loadable kernel module inside Linux (macOS personality for arm64 Linux)",
-      "bullets_zh": [
-        "已有超过 5,808 人星标，说明很多人在用或关注",
-        "主要使用 C 开发",
-        "打开项目主页可了解详细用法"
-      ],
-      "category_ids": [
-        "developer"
-      ],
-      "topics": [],
-      "stars": 5808,
-      "stars_delta_7d": 0,
-      "stars_delta_30d": 580,
-      "forks": 345,
-      "language": "C",
-      "homepage": null,
-      "html_url": "https://github.com/AFK-surf/xnulinux",
-      "avatar_url": "https://avatars.githubusercontent.com/u/221804798?v=4",
-      "description": "XNU as a loadable kernel module inside Linux (macOS personality for arm64 Linux)",
-      "source": "trending",
-      "scene": null,
-      "trend_periods": [
-        "month"
-      ],
-      "updated_at": "2026-12-06T22:06:42Z"
+      "updated_at": "2026-12-07T03:43:01Z"
     },
     {
       "id": "nexu-io/opengame",
@@ -1622,7 +1554,7 @@
       "title_zh": "opengame",
       "summary_zh": "opengame：The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for…",
       "bullets_zh": [
-        "已有超过 5,806 人星标，说明很多人在用或关注",
+        "已有超过 5,867 人星标，说明很多人在用或关注",
         "主要使用 TypeScript 开发",
         "标签：agent-skills、ai-agents、ai-game-generator、claude-code"
       ],
@@ -1651,10 +1583,10 @@
         "vibe-coding",
         "wechat-minigame"
       ],
-      "stars": 5806,
+      "stars": 5867,
       "stars_delta_7d": 0,
-      "stars_delta_30d": 580,
-      "forks": 889,
+      "stars_delta_30d": 586,
+      "forks": 897,
       "language": "TypeScript",
       "homepage": null,
       "html_url": "https://github.com/nexu-io/opengame",
@@ -1665,7 +1597,38 @@
       "trend_periods": [
         "month"
       ],
-      "updated_at": "2026-12-06T20:55:40Z"
+      "updated_at": "2026-12-07T03:53:40Z"
+    },
+    {
+      "id": "AFK-surf/xnulinux",
+      "full_name": "AFK-surf/xnulinux",
+      "name": "xnulinux",
+      "title_zh": "xnulinux",
+      "summary_zh": "xnulinux：XNU as a loadable kernel module inside Linux (macOS personality for arm64 Linux)",
+      "bullets_zh": [
+        "已有超过 5,838 人星标，说明很多人在用或关注",
+        "主要使用 C 开发",
+        "打开项目主页可了解详细用法"
+      ],
+      "category_ids": [
+        "developer"
+      ],
+      "topics": [],
+      "stars": 5838,
+      "stars_delta_7d": 0,
+      "stars_delta_30d": 583,
+      "forks": 348,
+      "language": "C",
+      "homepage": null,
+      "html_url": "https://github.com/AFK-surf/xnulinux",
+      "avatar_url": "https://avatars.githubusercontent.com/u/221804798?v=4",
+      "description": "XNU as a loadable kernel module inside Linux (macOS personality for arm64 Linux)",
+      "source": "trending",
+      "scene": null,
+      "trend_periods": [
+        "month"
+      ],
+      "updated_at": "2026-12-07T03:51:22Z"
     },
     {
       "id": "deepseek-ai/chat-demo",
@@ -1674,7 +1637,7 @@
       "title_zh": "chat-demo",
       "summary_zh": "chat-demo：Chat Demo",
       "bullets_zh": [
-        "已有超过 5,678 人星标，说明很多人在用或关注",
+        "已有超过 5,680 人星标，说明很多人在用或关注",
         "主要使用 TypeScript 开发",
         "打开项目主页可了解详细用法"
       ],
@@ -1682,10 +1645,10 @@
         "developer"
       ],
       "topics": [],
-      "stars": 5678,
+      "stars": 5680,
       "stars_delta_7d": 0,
-      "stars_delta_30d": 567,
-      "forks": 1394,
+      "stars_delta_30d": 568,
+      "forks": 1398,
       "language": "TypeScript",
       "homepage": "https://deepseek-ai.github.io/chat-demo/",
       "html_url": "https://github.com/deepseek-ai/chat-demo",
@@ -1696,38 +1659,7 @@
       "trend_periods": [
         "month"
       ],
-      "updated_at": "2026-12-06T17:52:54Z"
-    },
-    {
-      "id": "gamingwithhomie/larp",
-      "full_name": "gamingwithhomie/larp",
-      "name": "larp",
-      "title_zh": "larp",
-      "summary_zh": "larp：larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibilit…",
-      "bullets_zh": [
-        "已有超过 5,461 人星标，说明很多人在用或关注",
-        "主要使用 HLSL 开发",
-        "打开项目主页可了解详细用法"
-      ],
-      "category_ids": [
-        "developer"
-      ],
-      "topics": [],
-      "stars": 5461,
-      "stars_delta_7d": 273,
-      "stars_delta_30d": 546,
-      "forks": 982,
-      "language": "HLSL",
-      "homepage": null,
-      "html_url": "https://github.com/gamingwithhomie/larp",
-      "avatar_url": "https://avatars.githubusercontent.com/u/91866336?v=4",
-      "description": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
-      "source": "trending",
-      "scene": null,
-      "trend_periods": [
-        "month"
-      ],
-      "updated_at": "2026-12-06T22:10:48Z"
+      "updated_at": "2026-12-07T02:58:57Z"
     },
     {
       "id": "XinaTian/MROffice",
@@ -1736,7 +1668,7 @@
       "title_zh": "MROffice",
       "summary_zh": "MROffice：MR Office is now part of MRNote → github.com/mrnote-ai/MRNote. The open-sourc…",
       "bullets_zh": [
-        "已有超过 5,084 人星标，说明很多人在用或关注",
+        "已有超过 5,091 人星标，说明很多人在用或关注",
         "主要使用 TypeScript 开发",
         "标签：ai、ai-agent、claude-code、codex"
       ],
@@ -1766,10 +1698,10 @@
         "word",
         "xlsx"
       ],
-      "stars": 5084,
+      "stars": 5091,
       "stars_delta_7d": 0,
-      "stars_delta_30d": 508,
-      "forks": 287,
+      "stars_delta_30d": 509,
+      "forks": 288,
       "language": "TypeScript",
       "homepage": "https://mr-note.com",
       "html_url": "https://github.com/XinaTian/MROffice",
@@ -1780,38 +1712,7 @@
       "trend_periods": [
         "month"
       ],
-      "updated_at": "2026-12-06T22:04:31Z"
-    },
-    {
-      "id": "Reukix/Reloc",
-      "full_name": "Reukix/Reloc",
-      "name": "Reloc",
-      "title_zh": "Reloc",
-      "summary_zh": "Reloc：iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
-      "bullets_zh": [
-        "已有超过 4,983 人星标，说明很多人在用或关注",
-        "主要使用 Swift 开发",
-        "打开项目主页可了解详细用法"
-      ],
-      "category_ids": [
-        "developer"
-      ],
-      "topics": [],
-      "stars": 4983,
-      "stars_delta_7d": 0,
-      "stars_delta_30d": 498,
-      "forks": 1461,
-      "language": "Swift",
-      "homepage": null,
-      "html_url": "https://github.com/Reukix/Reloc",
-      "avatar_url": "https://avatars.githubusercontent.com/u/120629904?v=4",
-      "description": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
-      "source": "trending",
-      "scene": null,
-      "trend_periods": [
-        "month"
-      ],
-      "updated_at": "2026-12-06T21:27:26Z"
+      "updated_at": "2026-12-07T02:48:37Z"
     },
     {
       "id": "WhiteBr1ck/agy-powertools",
@@ -1820,7 +1721,7 @@
       "title_zh": "agy-powertools",
       "summary_zh": "agy-powertools：Antigravity 2.0 原生界面增强插件：界面汉化、类 Codex 紧凑排版与阶段汇报、上下文与缓存监控、会话分支及本地用量面板",
       "bullets_zh": [
-        "已有超过 4,940 人星标，说明很多人在用或关注",
+        "已有超过 5,003 人星标，说明很多人在用或关注",
         "主要使用 JavaScript 开发",
         "标签：antigravity、antigravity-plugin、codex、telemetry"
       ],
@@ -1834,10 +1735,10 @@
         "telemetry",
         "ui-enhancement"
       ],
-      "stars": 4940,
+      "stars": 5003,
       "stars_delta_7d": 0,
-      "stars_delta_30d": 494,
-      "forks": 244,
+      "stars_delta_30d": 500,
+      "forks": 250,
       "language": "JavaScript",
       "homepage": null,
       "html_url": "https://github.com/WhiteBr1ck/agy-powertools",
@@ -1848,7 +1749,107 @@
       "trend_periods": [
         "month"
       ],
-      "updated_at": "2026-12-06T21:43:21Z"
+      "updated_at": "2026-12-07T03:53:22Z"
+    },
+    {
+      "id": "Reukix/Reloc",
+      "full_name": "Reukix/Reloc",
+      "name": "Reloc",
+      "title_zh": "Reloc",
+      "summary_zh": "Reloc：iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
+      "bullets_zh": [
+        "已有超过 4,997 人星标，说明很多人在用或关注",
+        "主要使用 Swift 开发",
+        "打开项目主页可了解详细用法"
+      ],
+      "category_ids": [
+        "developer"
+      ],
+      "topics": [],
+      "stars": 4997,
+      "stars_delta_7d": 0,
+      "stars_delta_30d": 499,
+      "forks": 1467,
+      "language": "Swift",
+      "homepage": null,
+      "html_url": "https://github.com/Reukix/Reloc",
+      "avatar_url": "https://avatars.githubusercontent.com/u/120629904?v=4",
+      "description": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
+      "source": "trending",
+      "scene": null,
+      "trend_periods": [
+        "month"
+      ],
+      "updated_at": "2026-12-07T03:41:34Z"
+    },
+    {
+      "id": "ZiChuanLan/freebie-radar",
+      "full_name": "ZiChuanLan/freebie-radar",
+      "name": "freebie-radar",
+      "title_zh": "freebie-radar",
+      "summary_zh": "freebie-radar：白嫖与资讯资源聚合雷达：100+个源定时采集 + AI 二审过滤假福利 + 获取方式分级隔离抽奖/试用/推广 + Telegram 即时推送",
+      "bullets_zh": [
+        "已有超过 4,895 人星标，说明很多人在用或关注",
+        "主要使用 TypeScript 开发",
+        "打开项目主页可了解详细用法"
+      ],
+      "category_ids": [
+        "developer"
+      ],
+      "topics": [],
+      "stars": 4895,
+      "stars_delta_7d": 0,
+      "stars_delta_30d": 489,
+      "forks": 623,
+      "language": "TypeScript",
+      "homepage": "https://radar.zichuanlan.top",
+      "html_url": "https://github.com/ZiChuanLan/freebie-radar",
+      "avatar_url": "https://avatars.githubusercontent.com/u/139305401?v=4",
+      "description": "白嫖与资讯资源聚合雷达：100+个源定时采集 + AI 二审过滤假福利 + 获取方式分级隔离抽奖/试用/推广 + Telegram 即时推送",
+      "source": "trending",
+      "scene": null,
+      "trend_periods": [
+        "month"
+      ],
+      "updated_at": "2026-12-07T03:45:42Z"
+    },
+    {
+      "id": "DeadInternetStudios/100x-engineer-skill",
+      "full_name": "DeadInternetStudios/100x-engineer-skill",
+      "name": "100x-engineer-skill",
+      "title_zh": "100x-engineer-skill",
+      "summary_zh": "100x-engineer-skill：100x is a skill by a former Cursor engineer that turns prompts into formally …",
+      "bullets_zh": [
+        "已有超过 4,882 人星标，说明很多人在用或关注",
+        "主要使用 JavaScript 开发",
+        "标签：agent-skills、ai-agents、claude-code、codex"
+      ],
+      "category_ids": [
+        "developer"
+      ],
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "cursor",
+        "formal-verification"
+      ],
+      "stars": 4882,
+      "stars_delta_7d": 0,
+      "stars_delta_30d": 488,
+      "forks": 449,
+      "language": "JavaScript",
+      "homepage": null,
+      "html_url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+      "avatar_url": "https://avatars.githubusercontent.com/u/132347856?v=4",
+      "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
+      "source": "trending",
+      "scene": null,
+      "trend_periods": [
+        "month"
+      ],
+      "updated_at": "2026-12-07T03:51:15Z"
     },
     {
       "id": "gary23w/f-ck_data_brokers",
@@ -1857,7 +1858,7 @@
       "title_zh": "f-ck_data_brokers",
       "summary_zh": "f-ck_data_brokers：f*ck_data_brokers.py is a free, open-source Python script that sends opt-out …",
       "bullets_zh": [
-        "已有超过 4,824 人星标，说明很多人在用或关注",
+        "已有超过 4,848 人星标，说明很多人在用或关注",
         "主要使用 Python 开发",
         "标签：ccpa、cli、data-brokers、data-deletion"
       ],
@@ -1880,10 +1881,10 @@
         "privacy-tools",
         "python"
       ],
-      "stars": 4824,
+      "stars": 4848,
       "stars_delta_7d": 0,
-      "stars_delta_30d": 482,
-      "forks": 444,
+      "stars_delta_30d": 484,
+      "forks": 447,
       "language": "Python",
       "homepage": "https://agent.garrettstimpson.ca/remove",
       "html_url": "https://github.com/gary23w/f-ck_data_brokers",
@@ -1894,76 +1895,7 @@
       "trend_periods": [
         "month"
       ],
-      "updated_at": "2026-12-06T22:10:05Z"
-    },
-    {
-      "id": "ZiChuanLan/freebie-radar",
-      "full_name": "ZiChuanLan/freebie-radar",
-      "name": "freebie-radar",
-      "title_zh": "freebie-radar",
-      "summary_zh": "freebie-radar：白嫖与资讯资源聚合雷达：100+个源定时采集 + AI 二审过滤假福利 + 获取方式分级隔离抽奖/试用/推广 + Telegram 即时推送",
-      "bullets_zh": [
-        "已有超过 4,822 人星标，说明很多人在用或关注",
-        "主要使用 TypeScript 开发",
-        "打开项目主页可了解详细用法"
-      ],
-      "category_ids": [
-        "developer"
-      ],
-      "topics": [],
-      "stars": 4822,
-      "stars_delta_7d": 0,
-      "stars_delta_30d": 482,
-      "forks": 619,
-      "language": "TypeScript",
-      "homepage": "https://radar.zichuanlan.top",
-      "html_url": "https://github.com/ZiChuanLan/freebie-radar",
-      "avatar_url": "https://avatars.githubusercontent.com/u/139305401?v=4",
-      "description": "白嫖与资讯资源聚合雷达：100+个源定时采集 + AI 二审过滤假福利 + 获取方式分级隔离抽奖/试用/推广 + Telegram 即时推送",
-      "source": "trending",
-      "scene": null,
-      "trend_periods": [
-        "month"
-      ],
-      "updated_at": "2026-12-06T22:04:44Z"
-    },
-    {
-      "id": "DeadInternetStudios/100x-engineer-skill",
-      "full_name": "DeadInternetStudios/100x-engineer-skill",
-      "name": "100x-engineer-skill",
-      "title_zh": "100x-engineer-skill",
-      "summary_zh": "100x-engineer-skill：100x is a skill by a former Cursor engineer that turns prompts into formally …",
-      "bullets_zh": [
-        "已有超过 4,787 人星标，说明很多人在用或关注",
-        "主要使用 JavaScript 开发",
-        "标签：agent-skills、ai-agents、claude-code、codex"
-      ],
-      "category_ids": [
-        "developer"
-      ],
-      "topics": [
-        "agent-skills",
-        "ai-agents",
-        "claude-code",
-        "codex",
-        "cursor",
-        "formal-verification"
-      ],
-      "stars": 4787,
-      "stars_delta_7d": 0,
-      "stars_delta_30d": 478,
-      "forks": 438,
-      "language": "JavaScript",
-      "homepage": null,
-      "html_url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
-      "avatar_url": "https://avatars.githubusercontent.com/u/132347856?v=4",
-      "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
-      "source": "trending",
-      "scene": null,
-      "trend_periods": [
-        "month"
-      ],
-      "updated_at": "2026-12-06T22:11:03Z"
+      "updated_at": "2026-12-07T03:45:55Z"
     },
     {
       "id": "RMvdesi/obsidian-prism",
@@ -1972,7 +1904,7 @@
       "title_zh": "obsidian-prism",
       "summary_zh": "obsidian-prism：Optical UI, damped-spring choreography, 512K shallow-water vial, pixel mascot…",
       "bullets_zh": [
-        "已有超过 4,770 人星标，说明很多人在用或关注",
+        "已有超过 4,803 人星标，说明很多人在用或关注",
         "主要使用 JavaScript 开发",
         "标签：antigravity、desktop-customization、developer-tools、gplv3"
       ],
@@ -1990,9 +1922,9 @@
         "ui-theme",
         "webgl2"
       ],
-      "stars": 4770,
+      "stars": 4803,
       "stars_delta_7d": 0,
-      "stars_delta_30d": 477,
+      "stars_delta_30d": 480,
       "forks": 226,
       "language": "JavaScript",
       "homepage": "https://github.com/RMvdesi/obsidian-prism#readme",
@@ -2004,7 +1936,7 @@
       "trend_periods": [
         "month"
       ],
-      "updated_at": "2026-12-06T21:34:42Z"
+      "updated_at": "2026-12-07T03:49:56Z"
     },
     {
       "id": "jhaizhou-ops/S2Arm",
@@ -2013,7 +1945,7 @@
       "title_zh": "S2Arm",
       "summary_zh": "S2Arm：Run your own Switch games natively on iPhone, iPad, Mac and Android (Beta): g…",
       "bullets_zh": [
-        "已有超过 4,569 人星标，说明很多人在用或关注",
+        "已有超过 4,603 人星标，说明很多人在用或关注",
         "主要使用 C# 开发",
         "标签：android、apple-silicon、arm64、game-porting"
       ],
@@ -2034,10 +1966,10 @@
         "switch",
         "vulkan"
       ],
-      "stars": 4569,
+      "stars": 4603,
       "stars_delta_7d": 0,
-      "stars_delta_30d": 456,
-      "forks": 724,
+      "stars_delta_30d": 460,
+      "forks": 726,
       "language": "C#",
       "homepage": "https://s2arm.com",
       "html_url": "https://github.com/jhaizhou-ops/S2Arm",
@@ -2048,7 +1980,7 @@
       "trend_periods": [
         "month"
       ],
-      "updated_at": "2026-12-06T22:00:28Z"
+      "updated_at": "2026-12-07T03:37:50Z"
     },
     {
       "id": "mxhm11cr/WSM",
@@ -2057,7 +1989,7 @@
       "title_zh": "WSM",
       "summary_zh": "WSM：Run macOS applications on your Windows desktop, with a background runtime and…",
       "bullets_zh": [
-        "已有超过 4,388 人星标，说明很多人在用或关注",
+        "已有超过 4,549 人星标，说明很多人在用或关注",
         "主要使用 C++ 开发",
         "打开项目主页可了解详细用法"
       ],
@@ -2065,10 +1997,10 @@
         "developer"
       ],
       "topics": [],
-      "stars": 4388,
-      "stars_delta_7d": 219,
-      "stars_delta_30d": 438,
-      "forks": 279,
+      "stars": 4549,
+      "stars_delta_7d": 227,
+      "stars_delta_30d": 454,
+      "forks": 286,
       "language": "C++",
       "homepage": null,
       "html_url": "https://github.com/mxhm11cr/WSM",
@@ -2079,38 +2011,7 @@
       "trend_periods": [
         "month"
       ],
-      "updated_at": "2026-12-06T22:08:17Z"
-    },
-    {
-      "id": "tangerineturtle1/NX2navi",
-      "full_name": "tangerineturtle1/NX2navi",
-      "name": "NX2navi",
-      "title_zh": "NX2navi",
-      "summary_zh": "NX2navi 是 GitHub 上正在受到关注的开源项目。",
-      "bullets_zh": [
-        "已有超过 4,351 人星标，说明很多人在用或关注",
-        "主要使用 C 开发",
-        "打开项目主页可了解详细用法"
-      ],
-      "category_ids": [
-        "developer"
-      ],
-      "topics": [],
-      "stars": 4351,
-      "stars_delta_7d": 0,
-      "stars_delta_30d": 435,
-      "forks": 362,
-      "language": "C",
-      "homepage": null,
-      "html_url": "https://github.com/tangerineturtle1/NX2navi",
-      "avatar_url": "https://avatars.githubusercontent.com/u/178368288?v=4",
-      "description": null,
-      "source": "trending",
-      "scene": null,
-      "trend_periods": [
-        "month"
-      ],
-      "updated_at": "2026-12-06T19:43:29Z"
+      "updated_at": "2026-12-07T03:51:22Z"
     },
     {
       "id": "INK-Q/agy-fast",
@@ -2119,7 +2020,7 @@
       "title_zh": "agy-fast",
       "summary_zh": "agy-fast：Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE):…",
       "bullets_zh": [
-        "已有超过 4,346 人星标，说明很多人在用或关注",
+        "已有超过 4,412 人星标，说明很多人在用或关注",
         "主要使用 TypeScript 开发",
         "标签：ai-agent、ai-coding、antigravity、antigravity-cli"
       ],
@@ -2148,10 +2049,10 @@
         "plugin",
         "token-optimization"
       ],
-      "stars": 4346,
+      "stars": 4412,
       "stars_delta_7d": 0,
-      "stars_delta_30d": 434,
-      "forks": 220,
+      "stars_delta_30d": 441,
+      "forks": 224,
       "language": "TypeScript",
       "homepage": null,
       "html_url": "https://github.com/INK-Q/agy-fast",
@@ -2162,7 +2063,7 @@
       "trend_periods": [
         "month"
       ],
-      "updated_at": "2026-12-06T21:45:45Z"
+      "updated_at": "2026-12-07T03:47:42Z"
     },
     {
       "id": "Koimsurai/Arke",
@@ -2171,7 +2072,7 @@
       "title_zh": "Arke",
       "summary_zh": "Arke：A fast, beautiful file explorer for Windows that never makes you wait. Built …",
       "bullets_zh": [
-        "已有超过 4,323 人星标，说明很多人在用或关注",
+        "已有超过 4,395 人星标，说明很多人在用或关注",
         "主要使用 Rust 开发",
         "标签：file-explorer、file-manager、gpui、rust"
       ],
@@ -2186,10 +2087,10 @@
         "windows",
         "windows-11"
       ],
-      "stars": 4323,
+      "stars": 4395,
       "stars_delta_7d": 0,
-      "stars_delta_30d": 432,
-      "forks": 215,
+      "stars_delta_30d": 439,
+      "forks": 217,
       "language": "Rust",
       "homepage": null,
       "html_url": "https://github.com/Koimsurai/Arke",
@@ -2200,7 +2101,7 @@
       "trend_periods": [
         "month"
       ],
-      "updated_at": "2026-12-06T22:08:34Z"
+      "updated_at": "2026-12-07T03:53:23Z"
     },
     {
       "id": "FrigadeHQ/yogurt",
@@ -2209,7 +2110,7 @@
       "title_zh": "yogurt",
       "summary_zh": "yogurt：Private AI meeting notes that stay on your computer. No meeting bot. Free and…",
       "bullets_zh": [
-        "已有超过 4,275 人星标，说明很多人在用或关注",
+        "已有超过 4,288 人星标，说明很多人在用或关注",
         "主要使用 TypeScript 开发",
         "标签：ai-meeting-assistant、ai-notetaker、electron、granola-alternative"
       ],
@@ -2238,10 +2139,10 @@
         "whisper-cpp",
         "windows"
       ],
-      "stars": 4275,
+      "stars": 4288,
       "stars_delta_7d": 0,
-      "stars_delta_30d": 427,
-      "forks": 409,
+      "stars_delta_30d": 428,
+      "forks": 411,
       "language": "TypeScript",
       "homepage": "https://yogurt.so",
       "html_url": "https://github.com/FrigadeHQ/yogurt",
@@ -2252,7 +2153,98 @@
       "trend_periods": [
         "month"
       ],
-      "updated_at": "2026-12-06T21:57:25Z"
+      "updated_at": "2026-12-07T03:45:24Z"
+    },
+    {
+      "id": "pierridotite/mobile-agent-testers",
+      "full_name": "pierridotite/mobile-agent-testers",
+      "name": "mobile-agent-testers",
+      "title_zh": "mobile-agent-testers",
+      "summary_zh": "mobile-agent-testers：20 AI testers on 20 different phones, in parallel, on GitHub's free runners: …",
+      "bullets_zh": [
+        "已有超过 3,873 人星标，说明很多人在用或关注",
+        "主要使用 Python 开发",
+        "标签：accessibility-testing、ai-agents、ai-testing、android"
+      ],
+      "category_ids": [
+        "ai"
+      ],
+      "topics": [
+        "accessibility-testing",
+        "ai-agents",
+        "ai-testing",
+        "android",
+        "android-emulator",
+        "claude",
+        "claude-code",
+        "e2e-testing",
+        "exploratory-testing",
+        "expo",
+        "flutter",
+        "github-actions",
+        "ios",
+        "ios-simulator",
+        "llm",
+        "mobile-testing",
+        "qa",
+        "react-native",
+        "test-automation",
+        "ui-testing"
+      ],
+      "stars": 3873,
+      "stars_delta_7d": 0,
+      "stars_delta_30d": 387,
+      "forks": 442,
+      "language": "Python",
+      "homepage": null,
+      "html_url": "https://github.com/pierridotite/mobile-agent-testers",
+      "avatar_url": "https://avatars.githubusercontent.com/u/132000863?v=4",
+      "description": "20 AI testers on 20 different phones, in parallel, on GitHub's free runners: Claude Code agents on iOS Simulators and Android emulators that find broken flows, translation, layout and accessibility bugs",
+      "source": "trending",
+      "scene": null,
+      "trend_periods": [
+        "month"
+      ],
+      "updated_at": "2026-12-07T03:07:57Z"
+    },
+    {
+      "id": "microsoft/FreeHand",
+      "full_name": "microsoft/FreeHand",
+      "name": "FreeHand",
+      "title_zh": "FreeHand",
+      "summary_zh": "FreeHand：Freehand is an agent harness that leaves the decisions to the model: a ~200-w…",
+      "bullets_zh": [
+        "已有超过 3,755 人星标，说明很多人在用或关注",
+        "主要使用 Python 开发",
+        "标签：agent-harness、agentopt、ai-agents、cli"
+      ],
+      "category_ids": [
+        "developer"
+      ],
+      "topics": [
+        "agent-harness",
+        "agentopt",
+        "ai-agents",
+        "cli",
+        "coding-agent",
+        "llm-agents",
+        "terminal-agent"
+      ],
+      "stars": 3755,
+      "stars_delta_7d": 0,
+      "stars_delta_30d": 375,
+      "forks": 269,
+      "language": "Python",
+      "homepage": "https://microsoft.github.io/FreeHand/",
+      "html_url": "https://github.com/microsoft/FreeHand",
+      "avatar_url": "https://avatars.githubusercontent.com/u/6154722?v=4",
+      "description": "Freehand is an agent harness that leaves the decisions to the model: a ~200-word prompt, one bash tool, a context the model edits itself, and a meter for context, cost and time. With frontier models it beats Codex, Claude Code, Gemini CLI, OpenCode, Pi and DeepSeek Harness, scoring highest at the lowest cost in every setting we ran.",
+      "source": "trending",
+      "scene": null,
+      "trend_periods": [
+        "month"
+      ],
+      "updated_at": "2026-12-07T03:54:27Z"
     }
   ],
   "all": [
@@ -2263,7 +2255,7 @@
       "title_zh": "build-your-own-x",
       "summary_zh": "build-your-own-x：Master programming by recreating your favorite technologies from scratch.",
       "bullets_zh": [
-        "已有超过 567,749 人星标，说明很多人在用或关注",
+        "已有超过 567,787 人星标，说明很多人在用或关注",
         "主要使用 Markdown 开发",
         "标签：awesome-list、free、programming、tutorial-code"
       ],
@@ -2278,7 +2270,7 @@
         "tutorial-exercises",
         "tutorials"
       ],
-      "stars": 567749,
+      "stars": 567787,
       "stars_delta_7d": 0,
       "stars_delta_30d": 0,
       "forks": 53040,
@@ -2292,7 +2284,7 @@
       "trend_periods": [
         "all"
       ],
-      "updated_at": "2026-12-06T22:08:31Z"
+      "updated_at": "2026-12-07T03:47:03Z"
     },
     {
       "id": "sindresorhus/awesome",
@@ -2315,10 +2307,10 @@
         "resources",
         "unicorns"
       ],
-      "stars": 548571,
+      "stars": 548694,
       "stars_delta_7d": 0,
       "stars_delta_30d": 0,
-      "forks": 38903,
+      "forks": 38905,
       "language": null,
       "homepage": null,
       "html_url": "https://github.com/sindresorhus/awesome",
@@ -2329,7 +2321,7 @@
       "trend_periods": [
         "all"
       ],
-      "updated_at": "2026-12-06T22:11:09Z"
+      "updated_at": "2026-12-07T03:54:17Z"
     },
     {
       "id": "public-apis/public-apis",
@@ -2338,7 +2330,7 @@
       "title_zh": "public-apis",
       "summary_zh": "public-apis：A collective list of free APIs",
       "bullets_zh": [
-        "已有超过 503,316 人星标，说明很多人在用或关注",
+        "已有超过 503,369 人星标，说明很多人在用或关注",
         "主要使用 Python 开发",
         "标签：api、apis、dataset、development"
       ],
@@ -2360,10 +2352,10 @@
         "resources",
         "software"
       ],
-      "stars": 503316,
+      "stars": 503369,
       "stars_delta_7d": 0,
       "stars_delta_30d": 0,
-      "forks": 56908,
+      "forks": 56916,
       "language": "Python",
       "homepage": "https://APILayer.com/?utm_source=Github&utm_medium=Referral&utm_campaign=Public-apis-repo",
       "html_url": "https://github.com/public-apis/public-apis",
@@ -2374,7 +2366,7 @@
       "trend_periods": [
         "all"
       ],
-      "updated_at": "2026-12-06T22:08:17Z"
+      "updated_at": "2026-12-07T03:48:39Z"
     },
     {
       "id": "morluto/rea",
@@ -2383,7 +2375,7 @@
       "title_zh": "rea",
       "summary_zh": "rea：Reverse engineer anything, Reimagine everything. RE anything from app behavio…",
       "bullets_zh": [
-        "已有超过 491,368 人星标，说明很多人在用或关注",
+        "已有超过 491,592 人星标，说明很多人在用或关注",
         "主要使用 TypeScript 开发",
         "标签：agent-skills、ai、android、claude-code"
       ],
@@ -2413,10 +2405,10 @@
         "touhou",
         "typescript"
       ],
-      "stars": 491368,
+      "stars": 491592,
       "stars_delta_7d": 0,
       "stars_delta_30d": 0,
-      "forks": 118594,
+      "forks": 118627,
       "language": "TypeScript",
       "homepage": "https://rea.tools",
       "html_url": "https://github.com/morluto/rea",
@@ -2427,7 +2419,7 @@
       "trend_periods": [
         "all"
       ],
-      "updated_at": "2026-12-06T22:11:11Z"
+      "updated_at": "2026-12-07T03:54:00Z"
     },
     {
       "id": "freeCodeCamp/freeCodeCamp",
@@ -2460,10 +2452,10 @@
         "react",
         "teachers"
       ],
-      "stars": 459989,
+      "stars": 459998,
       "stars_delta_7d": 0,
       "stars_delta_30d": 0,
-      "forks": 47384,
+      "forks": 47382,
       "language": "TypeScript",
       "homepage": "https://contribute.freecodecamp.org",
       "html_url": "https://github.com/freeCodeCamp/freeCodeCamp",
@@ -2474,7 +2466,7 @@
       "trend_periods": [
         "all"
       ],
-      "updated_at": "2026-12-06T22:08:15Z"
+      "updated_at": "2026-12-07T03:47:00Z"
     },
     {
       "id": "EbookFoundation/free-programming-books",
@@ -2483,7 +2475,7 @@
       "title_zh": "free-programming-books",
       "summary_zh": "free-programming-books：:books: Freely available programming books",
       "bullets_zh": [
-        "已有超过 403,343 人星标，说明很多人在用或关注",
+        "已有超过 403,368 人星标，说明很多人在用或关注",
         "主要使用 Python 开发",
         "标签：books、education、hacktoberfest、list"
       ],
@@ -2497,10 +2489,10 @@
         "list",
         "resource"
       ],
-      "stars": 403343,
+      "stars": 403368,
       "stars_delta_7d": 0,
       "stars_delta_30d": 0,
-      "forks": 67468,
+      "forks": 67467,
       "language": "Python",
       "homepage": "https://ebookfoundation.github.io/free-programming-books/",
       "html_url": "https://github.com/EbookFoundation/free-programming-books",
@@ -2511,7 +2503,7 @@
       "trend_periods": [
         "all"
       ],
-      "updated_at": "2026-12-06T22:08:16Z"
+      "updated_at": "2026-12-07T03:54:28Z"
     },
     {
       "id": "openclaw/openclaw",
@@ -2520,7 +2512,7 @@
       "title_zh": "openclaw",
       "summary_zh": "openclaw：The AI that really does things. Any OS. Any Platform. The lobster way. 🦞",
       "bullets_zh": [
-        "已有超过 395,742 人星标，说明很多人在用或关注",
+        "已有超过 395,748 人星标，说明很多人在用或关注",
         "主要使用 TypeScript 开发",
         "标签：ai、assistant、crustacean、molty"
       ],
@@ -2536,10 +2528,10 @@
         "own-your-data",
         "personal"
       ],
-      "stars": 395742,
+      "stars": 395748,
       "stars_delta_7d": 0,
       "stars_delta_30d": 0,
-      "forks": 83097,
+      "forks": 83100,
       "language": "TypeScript",
       "homepage": "https://openclaw.ai",
       "html_url": "https://github.com/openclaw/openclaw",
@@ -2550,7 +2542,7 @@
       "trend_periods": [
         "all"
       ],
-      "updated_at": "2026-12-06T22:09:27Z"
+      "updated_at": "2026-12-07T03:46:32Z"
     },
     {
       "id": "donnemartin/system-design-primer",
@@ -2559,7 +2551,7 @@
       "title_zh": "system-design-primer",
       "summary_zh": "system-design-primer：Learn how to design large-scale systems. Prep for the system design interview…",
       "bullets_zh": [
-        "已有超过 379,515 人星标，说明很多人在用或关注",
+        "已有超过 379,546 人星标，说明很多人在用或关注",
         "主要使用 Python 开发",
         "标签：design、design-patterns、design-system、development"
       ],
@@ -2581,10 +2573,10 @@
         "web-application",
         "webapp"
       ],
-      "stars": 379515,
+      "stars": 379546,
       "stars_delta_7d": 0,
       "stars_delta_30d": 0,
-      "forks": 59471,
+      "forks": 59472,
       "language": "Python",
       "homepage": null,
       "html_url": "https://github.com/donnemartin/system-design-primer",
@@ -2595,7 +2587,7 @@
       "trend_periods": [
         "all"
       ],
-      "updated_at": "2026-12-06T22:09:15Z"
+      "updated_at": "2026-12-07T03:48:44Z"
     },
     {
       "id": "nilbuild/developer-roadmap",
@@ -2604,7 +2596,7 @@
       "title_zh": "developer-roadmap",
       "summary_zh": "developer-roadmap：Interactive roadmaps, guides and other educational content to help developers…",
       "bullets_zh": [
-        "已有超过 373,413 人星标，说明很多人在用或关注",
+        "已有超过 373,424 人星标，说明很多人在用或关注",
         "主要使用 TypeScript 开发",
         "标签：angular-roadmap、backend-roadmap、blockchain-roadmap、computer-science"
       ],
@@ -2631,10 +2623,10 @@
         "software-architect-roadmap",
         "vue-roadmap"
       ],
-      "stars": 373413,
+      "stars": 373424,
       "stars_delta_7d": 0,
       "stars_delta_30d": 0,
-      "forks": 45788,
+      "forks": 45776,
       "language": "TypeScript",
       "homepage": "https://roadmap.sh",
       "html_url": "https://github.com/nilbuild/developer-roadmap",
@@ -2645,7 +2637,7 @@
       "trend_periods": [
         "all"
       ],
-      "updated_at": "2026-12-06T22:08:07Z"
+      "updated_at": "2026-12-07T03:31:51Z"
     },
     {
       "id": "jwasham/coding-interview-university",
@@ -2654,7 +2646,7 @@
       "title_zh": "coding-interview-university",
       "summary_zh": "coding-interview-university：A complete computer science study plan to become a software engineer.",
       "bullets_zh": [
-        "已有超过 365,432 人星标，说明很多人在用或关注",
+        "已有超过 365,442 人星标，说明很多人在用或关注",
         "标签：algorithm、algorithms、coding-interview、coding-interviews"
       ],
       "category_ids": [
@@ -2674,10 +2666,10 @@
         "software-engineering",
         "study-plan"
       ],
-      "stars": 365432,
+      "stars": 365442,
       "stars_delta_7d": 0,
       "stars_delta_30d": 0,
-      "forks": 85363,
+      "forks": 85357,
       "language": null,
       "homepage": null,
       "html_url": "https://github.com/jwasham/coding-interview-university",
@@ -2688,7 +2680,7 @@
       "trend_periods": [
         "all"
       ],
-      "updated_at": "2026-12-06T21:58:05Z"
+      "updated_at": "2026-12-07T03:49:25Z"
     },
     {
       "id": "awesome-selfhosted/awesome-selfhosted",
@@ -2697,7 +2689,7 @@
       "title_zh": "awesome-selfhosted",
       "summary_zh": "awesome-selfhosted：A list of Free Software network services and web applications which can be ho…",
       "bullets_zh": [
-        "已有超过 343,799 人星标，说明很多人在用或关注",
+        "已有超过 343,873 人星标，说明很多人在用或关注",
         "标签：awesome、awesome-list、cloud、free-software"
       ],
       "category_ids": [
@@ -2714,7 +2706,7 @@
         "self-hosted",
         "selfhosted"
       ],
-      "stars": 343799,
+      "stars": 343873,
       "stars_delta_7d": 0,
       "stars_delta_30d": 0,
       "forks": 16070,
@@ -2728,7 +2720,7 @@
       "trend_periods": [
         "all"
       ],
-      "updated_at": "2026-12-06T22:11:05Z"
+      "updated_at": "2026-12-07T03:48:28Z"
     },
     {
       "id": "mattpocock/skills",
@@ -2737,7 +2729,7 @@
       "title_zh": "skills",
       "summary_zh": "skills：Skills for Real Engineers. Straight from my .agents directory.",
       "bullets_zh": [
-        "已有超过 341,191 人星标，说明很多人在用或关注",
+        "已有超过 341,372 人星标，说明很多人在用或关注",
         "主要使用 Shell 开发",
         "打开项目主页可了解详细用法"
       ],
@@ -2745,10 +2737,10 @@
         "developer"
       ],
       "topics": [],
-      "stars": 341191,
+      "stars": 341372,
       "stars_delta_7d": 0,
       "stars_delta_30d": 0,
-      "forks": 28954,
+      "forks": 28974,
       "language": "Shell",
       "homepage": "https://aihero.dev/skills",
       "html_url": "https://github.com/mattpocock/skills",
@@ -2759,7 +2751,7 @@
       "trend_periods": [
         "all"
       ],
-      "updated_at": "2026-12-06T22:11:44Z"
+      "updated_at": "2026-12-07T03:52:53Z"
     },
     {
       "id": "vinta/awesome-python",
@@ -2768,7 +2760,7 @@
       "title_zh": "awesome-python",
       "summary_zh": "awesome-python：The definitive list that answers \"I want to do X in Python, which tool should…",
       "bullets_zh": [
-        "已有超过 338,383 人星标，说明很多人在用或关注",
+        "已有超过 338,444 人星标，说明很多人在用或关注",
         "主要使用 Python 开发",
         "标签：awesome、awesome-list、python、python-frameworks"
       ],
@@ -2783,10 +2775,10 @@
         "python-libraries",
         "python-tools"
       ],
-      "stars": 338383,
+      "stars": 338444,
       "stars_delta_7d": 0,
       "stars_delta_30d": 0,
-      "forks": 29194,
+      "forks": 29193,
       "language": "Python",
       "homepage": "https://awesome-python.com/",
       "html_url": "https://github.com/vinta/awesome-python",
@@ -2797,7 +2789,7 @@
       "trend_periods": [
         "all"
       ],
-      "updated_at": "2026-12-06T22:11:07Z"
+      "updated_at": "2026-12-07T03:52:00Z"
     },
     {
       "id": "obra/superpowers",
@@ -2806,7 +2798,7 @@
       "title_zh": "superpowers",
       "summary_zh": "superpowers：An agentic skills framework & software development methodology that works.",
       "bullets_zh": [
-        "已有超过 333,861 人星标，说明很多人在用或关注",
+        "已有超过 334,005 人星标，说明很多人在用或关注",
         "主要使用 Shell 开发",
         "标签：ai、brainstorming、coding、obra"
       ],
@@ -2823,10 +2815,10 @@
         "subagent-driven-development",
         "superpowers"
       ],
-      "stars": 333861,
+      "stars": 334005,
       "stars_delta_7d": 0,
       "stars_delta_30d": 0,
-      "forks": 29943,
+      "forks": 29948,
       "language": "Shell",
       "homepage": null,
       "html_url": "https://github.com/obra/superpowers",
@@ -2837,7 +2829,7 @@
       "trend_periods": [
         "all"
       ],
-      "updated_at": "2026-12-06T22:09:18Z"
+      "updated_at": "2026-12-07T03:53:01Z"
     },
     {
       "id": "affaan-m/ECC",
@@ -2846,7 +2838,7 @@
       "title_zh": "ECC",
       "summary_zh": "ECC：The agent harness performance optimization system. Skills, instincts, memory,…",
       "bullets_zh": [
-        "已有超过 317,670 人星标，说明很多人在用或关注",
+        "已有超过 317,783 人星标，说明很多人在用或关注",
         "主要使用 JavaScript 开发",
         "标签：ai-agents、anthropic、claude、claude-code"
       ],
@@ -2865,10 +2857,10 @@
         "mcp",
         "productivity"
       ],
-      "stars": 317670,
+      "stars": 317783,
       "stars_delta_7d": 0,
       "stars_delta_30d": 0,
-      "forks": 46528,
+      "forks": 46537,
       "language": "JavaScript",
       "homepage": "https://ecc.tools",
       "html_url": "https://github.com/affaan-m/ECC",
@@ -2879,7 +2871,7 @@
       "trend_periods": [
         "all"
       ],
-      "updated_at": "2026-12-06T22:04:21Z"
+      "updated_at": "2026-12-07T03:51:08Z"
     },
     {
       "id": "deepseek-ai/deepseek-harness",
@@ -2888,7 +2880,7 @@
       "title_zh": "deepseek-harness",
       "summary_zh": "deepseek-harness：DeepSeek Harness: Everything is a Plugin.",
       "bullets_zh": [
-        "已有超过 291,561 人星标，说明很多人在用或关注",
+        "已有超过 291,648 人星标，说明很多人在用或关注",
         "主要使用 TypeScript 开发",
         "标签：ai-agents、cordis、dsh、dsh-plugin"
       ],
@@ -2901,10 +2893,10 @@
         "dsh",
         "dsh-plugin"
       ],
-      "stars": 291561,
+      "stars": 291648,
       "stars_delta_7d": 0,
       "stars_delta_30d": 0,
-      "forks": 36606,
+      "forks": 36620,
       "language": "TypeScript",
       "homepage": "https://deepseek.com/harness",
       "html_url": "https://github.com/deepseek-ai/deepseek-harness",
@@ -2915,7 +2907,7 @@
       "trend_periods": [
         "all"
       ],
-      "updated_at": "2026-12-06T22:10:24Z"
+      "updated_at": "2026-12-07T03:53:34Z"
     },
     {
       "id": "practical-tutorials/project-based-learning",
@@ -2924,7 +2916,7 @@
       "title_zh": "project-based-learning",
       "summary_zh": "project-based-learning：Curated list of project-based tutorials",
       "bullets_zh": [
-        "已有超过 291,119 人星标，说明很多人在用或关注",
+        "已有超过 291,133 人星标，说明很多人在用或关注",
         "主要使用 Python 开发",
         "标签：beginner-project、cpp、golang、javascript"
       ],
@@ -2941,7 +2933,7 @@
         "tutorial",
         "webdevelopment"
       ],
-      "stars": 291119,
+      "stars": 291133,
       "stars_delta_7d": 0,
       "stars_delta_30d": 0,
       "forks": 36918,
@@ -2955,7 +2947,7 @@
       "trend_periods": [
         "all"
       ],
-      "updated_at": "2026-12-06T22:04:21Z"
+      "updated_at": "2026-12-07T03:00:55Z"
     },
     {
       "id": "996icu/996.ICU",
@@ -2964,14 +2956,14 @@
       "title_zh": "996.ICU",
       "summary_zh": "996.ICU：Repo for counting stars and contributing. Press F to pay respect to glorious …",
       "bullets_zh": [
-        "已有超过 277,241 人星标，说明很多人在用或关注",
+        "已有超过 277,238 人星标，说明很多人在用或关注",
         "打开项目主页可了解详细用法"
       ],
       "category_ids": [
         "developer"
       ],
       "topics": [],
-      "stars": 277241,
+      "stars": 277238,
       "stars_delta_7d": 0,
       "stars_delta_30d": 0,
       "forks": 20595,
@@ -2985,7 +2977,7 @@
       "trend_periods": [
         "all"
       ],
-      "updated_at": "2026-12-06T19:42:39Z"
+      "updated_at": "2026-12-07T02:37:06Z"
     },
     {
       "id": "NousResearch/hermes-agent",
@@ -2994,7 +2986,7 @@
       "title_zh": "hermes-agent",
       "summary_zh": "hermes-agent：The agent that grows with you",
       "bullets_zh": [
-        "已有超过 268,766 人星标，说明很多人在用或关注",
+        "已有超过 268,798 人星标，说明很多人在用或关注",
         "主要使用 Python 开发",
         "标签：ai、ai-agent、ai-agents、anthropic"
       ],
@@ -3016,10 +3008,10 @@
         "nous-research",
         "openai"
       ],
-      "stars": 268766,
+      "stars": 268798,
       "stars_delta_7d": 0,
       "stars_delta_30d": 0,
-      "forks": 61275,
+      "forks": 61290,
       "language": "Python",
       "homepage": "https://hermes-agent.nousresearch.com",
       "html_url": "https://github.com/NousResearch/hermes-agent",
@@ -3030,7 +3022,7 @@
       "trend_periods": [
         "all"
       ],
-      "updated_at": "2026-12-06T22:07:04Z"
+      "updated_at": "2026-12-07T03:53:40Z"
     },
     {
       "id": "trimstray/the-book-of-secret-knowledge",
@@ -3039,7 +3031,7 @@
       "title_zh": "the-book-of-secret-knowledge",
       "summary_zh": "the-book-of-secret-knowledge：A collection of inspiring lists, manuals, cheatsheets, blogs, hacks, one-line…",
       "bullets_zh": [
-        "已有超过 264,085 人星标，说明很多人在用或关注",
+        "已有超过 264,140 人星标，说明很多人在用或关注",
         "标签：awesome、awesome-list、bsd、cheatsheets"
       ],
       "category_ids": [
@@ -3067,10 +3059,10 @@
         "security-researchers",
         "sysops"
       ],
-      "stars": 264085,
+      "stars": 264140,
       "stars_delta_7d": 0,
       "stars_delta_30d": 0,
-      "forks": 15065,
+      "forks": 15066,
       "language": null,
       "homepage": null,
       "html_url": "https://github.com/trimstray/the-book-of-secret-knowledge",
@@ -3081,7 +3073,7 @@
       "trend_periods": [
         "all"
       ],
-      "updated_at": "2026-12-06T22:02:53Z"
+      "updated_at": "2026-12-07T03:45:39Z"
     },
     {
       "id": "torvalds/linux",
@@ -3090,7 +3082,7 @@
       "title_zh": "linux",
       "summary_zh": "linux：Linux kernel source tree",
       "bullets_zh": [
-        "已有超过 257,353 人星标，说明很多人在用或关注",
+        "已有超过 257,576 人星标，说明很多人在用或关注",
         "主要使用 C 开发",
         "打开项目主页可了解详细用法"
       ],
@@ -3098,10 +3090,10 @@
         "developer"
       ],
       "topics": [],
-      "stars": 257353,
+      "stars": 257576,
       "stars_delta_7d": 0,
       "stars_delta_30d": 0,
-      "forks": 67172,
+      "forks": 67174,
       "language": "C",
       "homepage": null,
       "html_url": "https://github.com/torvalds/linux",
@@ -3112,7 +3104,7 @@
       "trend_periods": [
         "all"
       ],
-      "updated_at": "2026-12-06T22:00:35Z"
+      "updated_at": "2026-12-07T03:53:52Z"
     },
     {
       "id": "react/react",
@@ -3121,7 +3113,7 @@
       "title_zh": "react",
       "summary_zh": "react：The library for web and native user interfaces.",
       "bullets_zh": [
-        "已有超过 252,477 人星标，说明很多人在用或关注",
+        "已有超过 252,500 人星标，说明很多人在用或关注",
         "主要使用 JavaScript 开发",
         "标签：declarative、frontend、javascript、library"
       ],
@@ -3136,10 +3128,10 @@
         "react",
         "ui"
       ],
-      "stars": 252477,
+      "stars": 252500,
       "stars_delta_7d": 0,
       "stars_delta_30d": 0,
-      "forks": 52142,
+      "forks": 52138,
       "language": "JavaScript",
       "homepage": "https://react.dev",
       "html_url": "https://github.com/react/react",
@@ -3150,7 +3142,7 @@
       "trend_periods": [
         "all"
       ],
-      "updated_at": "2026-12-06T22:00:50Z"
+      "updated_at": "2026-12-07T03:48:02Z"
     },
     {
       "id": "multica-ai/andrej-karpathy-skills",
@@ -3159,17 +3151,17 @@
       "title_zh": "andrej-karpathy-skills",
       "summary_zh": "andrej-karpathy-skills：A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej …",
       "bullets_zh": [
-        "已有超过 238,981 人星标，说明很多人在用或关注",
+        "已有超过 239,026 人星标，说明很多人在用或关注",
         "打开项目主页可了解详细用法"
       ],
       "category_ids": [
         "developer"
       ],
       "topics": [],
-      "stars": 238981,
+      "stars": 239026,
       "stars_delta_7d": 0,
       "stars_delta_30d": 0,
-      "forks": 23739,
+      "forks": 23742,
       "language": null,
       "homepage": null,
       "html_url": "https://github.com/multica-ai/andrej-karpathy-skills",
@@ -3180,7 +3172,7 @@
       "trend_periods": [
         "all"
       ],
-      "updated_at": "2026-12-06T22:06:00Z"
+      "updated_at": "2026-12-07T03:44:32Z"
     },
     {
       "id": "anomalyco/opencode",
@@ -3189,7 +3181,7 @@
       "title_zh": "opencode",
       "summary_zh": "opencode：The open source coding agent.",
       "bullets_zh": [
-        "已有超过 231,410 人星标，说明很多人在用或关注",
+        "已有超过 231,448 人星标，说明很多人在用或关注",
         "主要使用 TypeScript 开发",
         "打开项目主页可了解详细用法"
       ],
@@ -3197,10 +3189,10 @@
         "developer"
       ],
       "topics": [],
-      "stars": 231410,
+      "stars": 231448,
       "stars_delta_7d": 0,
       "stars_delta_30d": 0,
-      "forks": 31646,
+      "forks": 31654,
       "language": "TypeScript",
       "homepage": "https://opencode.ai",
       "html_url": "https://github.com/anomalyco/opencode",
@@ -3211,7 +3203,7 @@
       "trend_periods": [
         "all"
       ],
-      "updated_at": "2026-12-06T22:11:03Z"
+      "updated_at": "2026-12-07T03:49:18Z"
     },
     {
       "id": "TheAlgorithms/Python",
@@ -3220,7 +3212,7 @@
       "title_zh": "Python",
       "summary_zh": "Python：All Algorithms implemented in Python",
       "bullets_zh": [
-        "已有超过 226,672 人星标，说明很多人在用或关注",
+        "已有超过 226,676 人星标，说明很多人在用或关注",
         "主要使用 Python 开发",
         "标签：algorithm、algorithm-competitions、algorithms-implemented、algos"
       ],
@@ -3243,10 +3235,10 @@
         "sorting-algorithms",
         "sorts"
       ],
-      "stars": 226672,
+      "stars": 226676,
       "stars_delta_7d": 0,
       "stars_delta_30d": 0,
-      "forks": 51373,
+      "forks": 51372,
       "language": "Python",
       "homepage": "https://thealgorithms.github.io/Python/",
       "html_url": "https://github.com/TheAlgorithms/Python",
@@ -3257,7 +3249,7 @@
       "trend_periods": [
         "all"
       ],
-      "updated_at": "2026-12-06T22:09:43Z"
+      "updated_at": "2026-12-07T03:51:01Z"
     },
     {
       "id": "firecrawl/firecrawl",
@@ -3266,7 +3258,7 @@
       "title_zh": "firecrawl",
       "summary_zh": "firecrawl：Firecrawl is the knowledge infrastructure to make your agents smarter. It con…",
       "bullets_zh": [
-        "已有超过 217,560 人星标，说明很多人在用或关注",
+        "已有超过 217,639 人星标，说明很多人在用或关注",
         "主要使用 TypeScript 开发",
         "标签：ai、ai-agents、ai-crawler、ai-scraping"
       ],
@@ -3295,10 +3287,10 @@
         "web-search",
         "webscraping"
       ],
-      "stars": 217560,
+      "stars": 217639,
       "stars_delta_7d": 0,
       "stars_delta_30d": 0,
-      "forks": 11654,
+      "forks": 11660,
       "language": "TypeScript",
       "homepage": "https://firecrawl.dev",
       "html_url": "https://github.com/firecrawl/firecrawl",
@@ -3309,7 +3301,7 @@
       "trend_periods": [
         "all"
       ],
-      "updated_at": "2026-12-06T22:11:30Z"
+      "updated_at": "2026-12-07T03:44:01Z"
     },
     {
       "id": "yt-dlp/yt-dlp",
@@ -3334,10 +3326,10 @@
         "youtube-downloader",
         "yt-dlp"
       ],
-      "stars": 213413,
+      "stars": 213466,
       "stars_delta_7d": 0,
       "stars_delta_30d": 0,
-      "forks": 18965,
+      "forks": 18973,
       "language": "Python",
       "homepage": "https://discord.gg/H5MNcFW63r",
       "html_url": "https://github.com/yt-dlp/yt-dlp",
@@ -3348,7 +3340,7 @@
       "trend_periods": [
         "all"
       ],
-      "updated_at": "2026-12-06T22:04:21Z"
+      "updated_at": "2026-12-07T03:48:28Z"
     },
     {
       "id": "n8n-io/n8n",
@@ -3387,10 +3379,10 @@
         "workflow",
         "workflow-automation"
       ],
-      "stars": 213321,
+      "stars": 213349,
       "stars_delta_7d": 0,
       "stars_delta_30d": 0,
-      "forks": 61770,
+      "forks": 61771,
       "language": "TypeScript",
       "homepage": "https://n8n.io",
       "html_url": "https://github.com/n8n-io/n8n",
@@ -3401,7 +3393,7 @@
       "trend_periods": [
         "all"
       ],
-      "updated_at": "2026-12-06T22:01:14Z"
+      "updated_at": "2026-12-07T03:41:56Z"
     },
     {
       "id": "ossu/computer-science",
@@ -3410,7 +3402,7 @@
       "title_zh": "computer-science",
       "summary_zh": "computer-science：🎓 Path to a free self-taught education in Computer Science!",
       "bullets_zh": [
-        "已有超过 212,299 人星标，说明很多人在用或关注",
+        "已有超过 212,309 人星标，说明很多人在用或关注",
         "主要使用 HTML 开发",
         "标签：awesome-list、computer-science、courses、curriculum"
       ],
@@ -3423,10 +3415,10 @@
         "courses",
         "curriculum"
       ],
-      "stars": 212299,
+      "stars": 212309,
       "stars_delta_7d": 0,
       "stars_delta_30d": 0,
-      "forks": 26347,
+      "forks": 26348,
       "language": "HTML",
       "homepage": "https://cs.ossu.dev",
       "html_url": "https://github.com/ossu/computer-science",
@@ -3437,7 +3429,7 @@
       "trend_periods": [
         "all"
       ],
-      "updated_at": "2026-12-06T22:09:21Z"
+      "updated_at": "2026-12-07T03:39:26Z"
     },
     {
       "id": "vuejs/vue",
@@ -3446,7 +3438,7 @@
       "title_zh": "vue",
       "summary_zh": "vue：This is the repo for Vue 2. For Vue 3, go to https://github.com/vuejs/core",
       "bullets_zh": [
-        "已有超过 211,892 人星标，说明很多人在用或关注",
+        "已有超过 211,904 人星标，说明很多人在用或关注",
         "主要使用 TypeScript 开发",
         "标签：framework、frontend、javascript、vue"
       ],
@@ -3459,10 +3451,10 @@
         "javascript",
         "vue"
       ],
-      "stars": 211892,
+      "stars": 211904,
       "stars_delta_7d": 0,
       "stars_delta_30d": 0,
-      "forks": 33738,
+      "forks": 33735,
       "language": "TypeScript",
       "homepage": "http://v2.vuejs.org",
       "html_url": "https://github.com/vuejs/vue",
@@ -3473,7 +3465,7 @@
       "trend_periods": [
         "all"
       ],
-      "updated_at": "2026-12-06T22:09:34Z"
+      "updated_at": "2026-12-07T03:54:56Z"
     }
   ]
 }
